@@ -1,0 +1,26 @@
+keyword	TC	Centrality	Burst	PY	BurstBegin	BurstEnd	Span	HalfLife2	Status	WaitingTime
+@PHRASEhierarchy proce	3.0	0.0	1.1183	2006	2006	2007	2	0.5	1	0
+@PHRASEframework	5.0	0.0	1.4199	2014	2014	2017	4	2.5	1	0
+@PHRASEmanagement	14.0	0.0	2.1583	2001	2017	2020	4	15.5	1	16
+@PHRASEmulticriteria evaluation	2.0	0.0	1.1558	2015	2015	2016	2	0.5	1	0
+@PHRASEdematel	3.0	0.0	0.9949	2015	2015	2020	6	1.5	1	0
+@PHRASEgeographical information system	9.0	0.0	0.7308	2001	2016	2018	3	14.5	1	15
+@PHRASEsite selection	5.0	0.0	1.9444	2001	2017	2018	2	15.5	1	16
+@PHRASEenvironmental factor	2.0	0.0	0.662	2015	2015	2020	6	3.5	1	0
+@PHRASEdecision support	2.0	0.0	0.9748	2004	2004	2007	4	2.5	1	0
+@PHRASEgenetic algorithm	2.0	0.0	0.7882	2006	2006	2014	9	7.5	1	0
+@PHRASEdisposal	2.0	0.0	1.0927	2018	2018	2020	3	0.5	1	0
+@PHRASEarea	2.0	0.0	1.0516	2017	2017	2018	2	0.5	1	0
+@PHRASEgis software	2.0	0.0	0.898	2017	2017	2020	4	1.5	1	0
+@PHRASEgeographic informationsystem	2.0	0.0	0.7498	1998	1998	2007	10	8.5	1	0
+@PHRASEanalytic hierarchy proce	6.0	0.0	1.5736	2007	2017	2020	4	11.5	1	10
+@PHRASEsystem	5.0	0.0	1.3509	2005	2015	2018	4	11.5	1	10
+@PHRASEmodel	10.0	0.0	3.1463	2014	2017	2020	4	2.5	1	3
+@PHRASEoptimization	2.0	0.0	0.6977	2014	2014	2018	5	3.5	1	0
+@PHRASEenvironment	2.0	0.0	1.0927	2018	2018	2020	3	0.5	1	0
+@PHRASEprovince	2.0	0.0	0.9473	2018	2018	2020	3	1.5	1	0
+@PHRASEpublic participation	3.0	0.0	1.1928	2009	2009	2016	8	2.5	1	0
+@PHRASEclimate change	4.0	0.0	0.8122	2014	2017	2020	4	4.5	1	3
+@PHRASEintegrated assessment	2.0	0.0	0.6702	2007	2007	2016	10	8.5	1	0
+@PHRASEgeographic information system	10.0	0.0	1.2063	2002	2016	2018	3	14.5	1	14
+Boroushaki S, 2010, COMPUT ENVIRON URBAN, V34, P322, DOI 10.1016/j.compenvurbsys.2010.02.006	2.0	0.0	1.0598	2010	2012	2015	4	4.5	1	2

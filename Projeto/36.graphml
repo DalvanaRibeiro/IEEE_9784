@@ -1,0 +1,1231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+<key id="name" for="node" attr.name="name" attr.type="string"/>
+<key id="label" for="node" attr.name="label" attr.type="string"/>
+<key id="author" for="node" attr.name="author" attr.type="string"/>
+<key id="year" for="node" attr.name="year" attr.type="string"/>
+<key id="title" for="node" attr.name="title" attr.type="string"/>
+<key id="so" for="node" attr.name="so" attr.type="string"/>
+<key id="vol" for="node" attr.name="vol" attr.type="string"/>
+<key id="page" for="node" attr.name="pg" attr.type="string"/>
+<key id="ut" for="node" attr.name="ut" attr.type="string"/>
+<key id="freq" for="node" attr.name="freq" attr.type="integer"/>
+<key id="centrality" for="node" attr.name="centrality" attr.type="double"/>
+<key id="weight" for="edge" attr.name="weight" attr.type="float"/>
+<key id="slice" for="edge" attr.name="slice" attr.type="integer"/>
+<key id="year" for="edge" attr.name="year" attr.type="string"/>
+<graph edgedefault="undirected">
+<node id="0">
+  <data key="name">REGIONAL  URBAN PLANNING</data>
+  <data key="label">REGIONAL  URBAN PLANNING</data>
+  <data key="author">REGIONAL  URBAN PLANNING</data>
+  <data key="year">1996</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">4</data>
+</node>
+<node id="1">
+  <data key="name">MATHEMATICS</data>
+  <data key="label">MATHEMATICS, APPLIED</data>
+  <data key="author">MATHEMATICS, APPLIED</data>
+  <data key="year">2006</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="2">
+  <data key="name">WATER RESOURCES</data>
+  <data key="label">WATER RESOURCES</data>
+  <data key="author">WATER RESOURCES</data>
+  <data key="year">2002</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">4</data>
+</node>
+<node id="3">
+  <data key="name">SCIENCE  TECHNOLOGY - OTHER TOPICS</data>
+  <data key="label">SCIENCE  TECHNOLOGY - OTHER TOPICS</data>
+  <data key="author">SCIENCE  TECHNOLOGY - OTHER TOPICS</data>
+  <data key="year">2010</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">14</data>
+</node>
+<node id="4">
+  <data key="name">MATHEMATICS</data>
+  <data key="label">MATHEMATICS</data>
+  <data key="author">MATHEMATICS</data>
+  <data key="year">2006</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="5">
+  <data key="name">REMOTE SENSING</data>
+  <data key="label">REMOTE SENSING</data>
+  <data key="author">REMOTE SENSING</data>
+  <data key="year">2009</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">8</data>
+</node>
+<node id="6">
+  <data key="name">ENGINEERING</data>
+  <data key="label">ENGINEERING, CIVIL</data>
+  <data key="author">ENGINEERING, CIVIL</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="7">
+  <data key="name">GEOSCIENCES</data>
+  <data key="label">GEOSCIENCES, MULTIDISCIPLINARY</data>
+  <data key="author">GEOSCIENCES, MULTIDISCIPLINARY</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="8">
+  <data key="name">CONSTRUCTION  BUILDING TECHNOLOGY</data>
+  <data key="label">CONSTRUCTION  BUILDING TECHNOLOGY</data>
+  <data key="author">CONSTRUCTION  BUILDING TECHNOLOGY</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="9">
+  <data key="name">URBAN STUDIES</data>
+  <data key="label">URBAN STUDIES</data>
+  <data key="author">URBAN STUDIES</data>
+  <data key="year">2001</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">4</data>
+</node>
+<node id="10">
+  <data key="name">INFORMATION SCIENCE  LIBRARY SCIENCE</data>
+  <data key="label">INFORMATION SCIENCE  LIBRARY SCIENCE</data>
+  <data key="author">INFORMATION SCIENCE  LIBRARY SCIENCE</data>
+  <data key="year">2006</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">3</data>
+</node>
+<node id="11">
+  <data key="name">AGRICULTURE</data>
+  <data key="label">AGRICULTURE, MULTIDISCIPLINARY</data>
+  <data key="author">AGRICULTURE, MULTIDISCIPLINARY</data>
+  <data key="year">2008</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">5</data>
+</node>
+<node id="12">
+  <data key="name">PUBLIC ADMINISTRATION</data>
+  <data key="label">PUBLIC ADMINISTRATION</data>
+  <data key="author">PUBLIC ADMINISTRATION</data>
+  <data key="year">1995</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">5</data>
+</node>
+<node id="13">
+  <data key="name">ENVIRONMENTAL SCIENCES  ECOLOGY</data>
+  <data key="label">ENVIRONMENTAL SCIENCES  ECOLOGY</data>
+  <data key="author">ENVIRONMENTAL SCIENCES  ECOLOGY</data>
+  <data key="year">1996</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">21</data>
+</node>
+<node id="14">
+  <data key="name">ENGINEERING</data>
+  <data key="label">ENGINEERING, INDUSTRIAL</data>
+  <data key="author">ENGINEERING, INDUSTRIAL</data>
+  <data key="year">2014</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="15">
+  <data key="name">GEOGRAPHY</data>
+  <data key="label">GEOGRAPHY</data>
+  <data key="author">GEOGRAPHY</data>
+  <data key="year">1996</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">12</data>
+</node>
+<node id="16">
+  <data key="name">AUTOMATION  CONTROL SYSTEMS</data>
+  <data key="label">AUTOMATION  CONTROL SYSTEMS</data>
+  <data key="author">AUTOMATION  CONTROL SYSTEMS</data>
+  <data key="year">2014</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="17">
+  <data key="name">GREEN  SUSTAINABLE SCIENCE  TECHNOLOGY</data>
+  <data key="label">GREEN  SUSTAINABLE SCIENCE  TECHNOLOGY</data>
+  <data key="author">GREEN  SUSTAINABLE SCIENCE  TECHNOLOGY</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">12</data>
+</node>
+<node id="18">
+  <data key="name">PHYSICAL GEOGRAPHY</data>
+  <data key="label">PHYSICAL GEOGRAPHY</data>
+  <data key="author">PHYSICAL GEOGRAPHY</data>
+  <data key="year">2001</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">9</data>
+</node>
+<node id="19">
+  <data key="name">AGRICULTURE</data>
+  <data key="label">AGRICULTURE</data>
+  <data key="author">AGRICULTURE</data>
+  <data key="year">2008</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">5</data>
+</node>
+<node id="20">
+  <data key="name">ENERGY  FUELS</data>
+  <data key="label">ENERGY  FUELS</data>
+  <data key="author">ENERGY  FUELS</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="21">
+  <data key="name">MULTIDISCIPLINARY SCIENCES</data>
+  <data key="label">MULTIDISCIPLINARY SCIENCES</data>
+  <data key="author">MULTIDISCIPLINARY SCIENCES</data>
+  <data key="year">2010</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="22">
+  <data key="name">COMPUTER SCIENCE</data>
+  <data key="label">COMPUTER SCIENCE, INFORMATION SYSTEMS</data>
+  <data key="author">COMPUTER SCIENCE, INFORMATION SYSTEMS</data>
+  <data key="year">1998</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">7</data>
+</node>
+<node id="23">
+  <data key="name">IMAGING SCIENCE  PHOTOGRAPHIC TECHNOLOGY</data>
+  <data key="label">IMAGING SCIENCE  PHOTOGRAPHIC TECHNOLOGY</data>
+  <data key="author">IMAGING SCIENCE  PHOTOGRAPHIC TECHNOLOGY</data>
+  <data key="year">2009</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">3</data>
+</node>
+<node id="24">
+  <data key="name">COMPUTER SCIENCE</data>
+  <data key="label">COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE</data>
+  <data key="author">COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE</data>
+  <data key="year">1998</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="25">
+  <data key="name">ENGINEERING</data>
+  <data key="label">ENGINEERING, ELECTRICAL  ELECTRONIC</data>
+  <data key="author">ENGINEERING, ELECTRICAL  ELECTRONIC</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="26">
+  <data key="name">ENVIRONMENTAL SCIENCES</data>
+  <data key="label">ENVIRONMENTAL SCIENCES</data>
+  <data key="author">ENVIRONMENTAL SCIENCES</data>
+  <data key="year">2002</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">17</data>
+</node>
+<node id="27">
+  <data key="name">COMPUTER SCIENCE</data>
+  <data key="label">COMPUTER SCIENCE, INTERDISCIPLINARY APPLICATIONS</data>
+  <data key="author">COMPUTER SCIENCE, INTERDISCIPLINARY APPLICATIONS</data>
+  <data key="year">1996</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">12</data>
+</node>
+<node id="28">
+  <data key="name">OPERATIONS RESEARCH  MANAGEMENT SCIENCE</data>
+  <data key="label">OPERATIONS RESEARCH  MANAGEMENT SCIENCE</data>
+  <data key="author">OPERATIONS RESEARCH  MANAGEMENT SCIENCE</data>
+  <data key="year">1996</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">5</data>
+</node>
+<node id="29">
+  <data key="name">GEOGRAPHY</data>
+  <data key="label">GEOGRAPHY, PHYSICAL</data>
+  <data key="author">GEOGRAPHY, PHYSICAL</data>
+  <data key="year">2001</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">9</data>
+</node>
+<node id="30">
+  <data key="name">COMPUTER SCIENCE</data>
+  <data key="label">COMPUTER SCIENCE</data>
+  <data key="author">COMPUTER SCIENCE</data>
+  <data key="year">1996</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">20</data>
+</node>
+<node id="31">
+  <data key="name">GEOLOGY</data>
+  <data key="label">GEOLOGY</data>
+  <data key="author">GEOLOGY</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="32">
+  <data key="name">ENGINEERING</data>
+  <data key="label">ENGINEERING, ENVIRONMENTAL</data>
+  <data key="author">ENGINEERING, ENVIRONMENTAL</data>
+  <data key="year">1996</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">9</data>
+</node>
+<node id="33">
+  <data key="name">ECOLOGY</data>
+  <data key="label">ECOLOGY</data>
+  <data key="author">ECOLOGY</data>
+  <data key="year">2001</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">3</data>
+</node>
+<node id="34">
+  <data key="name">ENVIRONMENTAL STUDIES</data>
+  <data key="label">ENVIRONMENTAL STUDIES</data>
+  <data key="author">ENVIRONMENTAL STUDIES</data>
+  <data key="year">1996</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">10</data>
+</node>
+<node id="35">
+  <data key="name">ENGINEERING</data>
+  <data key="label">ENGINEERING</data>
+  <data key="author">ENGINEERING</data>
+  <data key="year">1996</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">11</data>
+</node>
+<edge source="0" target="12">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="0" target="13">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="0" target="15">
+  <data key="weight">1.0</data>
+  <data key="slice">17</data>
+  <data key="year">2012</data>
+</edge>
+<edge source="0" target="18">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="0" target="27">
+  <data key="weight">1.0</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="0" target="29">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="0" target="30">
+  <data key="weight">1.0</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="0" target="32">
+  <data key="weight">1.0</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="0" target="33">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="0" target="34">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="0" target="35">
+  <data key="weight">1.0</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="1" target="4">
+  <data key="weight">1.0</data>
+  <data key="slice">11</data>
+  <data key="year">2006</data>
+</edge>
+<edge source="1" target="27">
+  <data key="weight">1.0</data>
+  <data key="slice">11</data>
+  <data key="year">2006</data>
+</edge>
+<edge source="1" target="28">
+  <data key="weight">1.0</data>
+  <data key="slice">11</data>
+  <data key="year">2006</data>
+</edge>
+<edge source="1" target="30">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">11</data>
+  <data key="year">2006</data>
+</edge>
+<edge source="2" target="13">
+  <data key="weight">1.0</data>
+  <data key="slice">7</data>
+  <data key="year">2002</data>
+</edge>
+<edge source="2" target="26">
+  <data key="weight">1.0</data>
+  <data key="slice">7</data>
+  <data key="year">2002</data>
+</edge>
+<edge source="2" target="27">
+  <data key="weight">1.0</data>
+  <data key="slice">7</data>
+  <data key="year">2002</data>
+</edge>
+<edge source="2" target="30">
+  <data key="weight">1.0</data>
+  <data key="slice">7</data>
+  <data key="year">2002</data>
+</edge>
+<edge source="2" target="32">
+  <data key="weight">1.0</data>
+  <data key="slice">7</data>
+  <data key="year">2002</data>
+</edge>
+<edge source="2" target="35">
+  <data key="weight">1.0</data>
+  <data key="slice">7</data>
+  <data key="year">2002</data>
+</edge>
+<edge source="3" target="8">
+  <data key="weight">0.40824830532073975</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="3" target="13">
+  <data key="weight">0.8944271802902222</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="3" target="17">
+  <data key="weight">1.0</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="3" target="20">
+  <data key="weight">0.5773502588272095</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="3" target="21">
+  <data key="weight">1.0</data>
+  <data key="slice">15</data>
+  <data key="year">2010</data>
+</edge>
+<edge source="3" target="26">
+  <data key="weight">0.8944271802902222</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="3" target="32">
+  <data key="weight">0.3535533845424652</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="3" target="34">
+  <data key="weight">8.660254025016911E-7</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="3" target="35">
+  <data key="weight">0.28867512941360474</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="4" target="27">
+  <data key="weight">1.0</data>
+  <data key="slice">11</data>
+  <data key="year">2006</data>
+</edge>
+<edge source="4" target="28">
+  <data key="weight">1.0</data>
+  <data key="slice">11</data>
+  <data key="year">2006</data>
+</edge>
+<edge source="4" target="30">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">11</data>
+  <data key="year">2006</data>
+</edge>
+<edge source="5" target="7">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="5" target="13">
+  <data key="weight">0.40824830532073975</data>
+  <data key="slice">25</data>
+  <data key="year">2020</data>
+</edge>
+<edge source="5" target="18">
+  <data key="weight">5.773503062300733E-7</data>
+  <data key="slice">25</data>
+  <data key="year">2020</data>
+</edge>
+<edge source="5" target="22">
+  <data key="weight">5.773503062300733E-7</data>
+  <data key="slice">25</data>
+  <data key="year">2020</data>
+</edge>
+<edge source="5" target="23">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="5" target="26">
+  <data key="weight">0.40824830532073975</data>
+  <data key="slice">25</data>
+  <data key="year">2020</data>
+</edge>
+<edge source="5" target="29">
+  <data key="weight">5.773503062300733E-7</data>
+  <data key="slice">25</data>
+  <data key="year">2020</data>
+</edge>
+<edge source="5" target="30">
+  <data key="weight">5.773503062300733E-7</data>
+  <data key="slice">25</data>
+  <data key="year">2020</data>
+</edge>
+<edge source="5" target="31">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="6" target="8">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="6" target="32">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="6" target="35">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="7" target="13">
+  <data key="weight">0.5773502588272095</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="7" target="23">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="7" target="26">
+  <data key="weight">0.5773502588272095</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="7" target="31">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="8" target="17">
+  <data key="weight">0.40824830532073975</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="8" target="20">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="8" target="32">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="8" target="35">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="9" target="12">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="9" target="13">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="9" target="15">
+  <data key="weight">1.0</data>
+  <data key="slice">17</data>
+  <data key="year">2012</data>
+</edge>
+<edge source="9" target="18">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="9" target="29">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="9" target="33">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="9" target="34">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="10" target="15">
+  <data key="weight">1.0</data>
+  <data key="slice">11</data>
+  <data key="year">2006</data>
+</edge>
+<edge source="10" target="18">
+  <data key="weight">1.0</data>
+  <data key="slice">11</data>
+  <data key="year">2006</data>
+</edge>
+<edge source="10" target="22">
+  <data key="weight">1.0</data>
+  <data key="slice">11</data>
+  <data key="year">2006</data>
+</edge>
+<edge source="10" target="29">
+  <data key="weight">1.0</data>
+  <data key="slice">11</data>
+  <data key="year">2006</data>
+</edge>
+<edge source="10" target="30">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">11</data>
+  <data key="year">2006</data>
+</edge>
+<edge source="11" target="19">
+  <data key="weight">1.0</data>
+  <data key="slice">13</data>
+  <data key="year">2008</data>
+</edge>
+<edge source="11" target="27">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="11" target="30">
+  <data key="weight">0.5773502588272095</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="12" target="13">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="12" target="15">
+  <data key="weight">1.0</data>
+  <data key="slice">17</data>
+  <data key="year">2012</data>
+</edge>
+<edge source="12" target="18">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="12" target="27">
+  <data key="weight">1.0</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="12" target="29">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="12" target="30">
+  <data key="weight">1.0</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="12" target="32">
+  <data key="weight">1.0</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="12" target="33">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="12" target="34">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="12" target="35">
+  <data key="weight">1.0</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="13" target="15">
+  <data key="weight">9.999999974752427E-7</data>
+  <data key="slice">17</data>
+  <data key="year">2012</data>
+</edge>
+<edge source="13" target="17">
+  <data key="weight">8.944272167354939E-7</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="13" target="18">
+  <data key="weight">9.999999974752427E-7</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="13" target="23">
+  <data key="weight">0.5773502588272095</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="13" target="26">
+  <data key="weight">1.0</data>
+  <data key="slice">7</data>
+  <data key="year">2002</data>
+</edge>
+<edge source="13" target="27">
+  <data key="weight">3.162277835144778E-7</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="13" target="29">
+  <data key="weight">9.999999974752427E-7</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="13" target="30">
+  <data key="weight">2.2360680418387346E-7</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="13" target="31">
+  <data key="weight">0.5773502588272095</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="13" target="32">
+  <data key="weight">6.324555670289556E-7</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="13" target="33">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="13" target="34">
+  <data key="weight">9.999999974752427E-7</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="13" target="35">
+  <data key="weight">5.163977903066552E-7</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="14" target="16">
+  <data key="weight">1.0</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="14" target="27">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="14" target="30">
+  <data key="weight">0.5773502588272095</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="14" target="35">
+  <data key="weight">1.0</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="15" target="18">
+  <data key="weight">1.0</data>
+  <data key="slice">11</data>
+  <data key="year">2006</data>
+</edge>
+<edge source="15" target="22">
+  <data key="weight">1.0</data>
+  <data key="slice">11</data>
+  <data key="year">2006</data>
+</edge>
+<edge source="15" target="27">
+  <data key="weight">1.0</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="15" target="29">
+  <data key="weight">1.0</data>
+  <data key="slice">11</data>
+  <data key="year">2006</data>
+</edge>
+<edge source="15" target="30">
+  <data key="weight">1.0</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="15" target="32">
+  <data key="weight">1.0</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="15" target="33">
+  <data key="weight">1.0</data>
+  <data key="slice">17</data>
+  <data key="year">2012</data>
+</edge>
+<edge source="15" target="34">
+  <data key="weight">1.0</data>
+  <data key="slice">17</data>
+  <data key="year">2012</data>
+</edge>
+<edge source="15" target="35">
+  <data key="weight">1.0</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="16" target="27">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="16" target="30">
+  <data key="weight">0.5773502588272095</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="16" target="35">
+  <data key="weight">9.999999974752427E-7</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="17" target="20">
+  <data key="weight">0.5773502588272095</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="17" target="26">
+  <data key="weight">0.8944271802902222</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="17" target="32">
+  <data key="weight">0.3535533845424652</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="17" target="34">
+  <data key="weight">8.660254025016911E-7</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="17" target="35">
+  <data key="weight">0.28867512941360474</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="18" target="22">
+  <data key="weight">1.0</data>
+  <data key="slice">11</data>
+  <data key="year">2006</data>
+</edge>
+<edge source="18" target="29">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="18" target="30">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">11</data>
+  <data key="year">2006</data>
+</edge>
+<edge source="18" target="33">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="18" target="34">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="19" target="27">
+  <data key="weight">1.0</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="19" target="30">
+  <data key="weight">0.5773502588272095</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="22" target="24">
+  <data key="weight">1.0</data>
+  <data key="slice">3</data>
+  <data key="year">1998</data>
+</edge>
+<edge source="22" target="28">
+  <data key="weight">9.999999974752427E-7</data>
+  <data key="slice">3</data>
+  <data key="year">1998</data>
+</edge>
+<edge source="22" target="29">
+  <data key="weight">1.0</data>
+  <data key="slice">11</data>
+  <data key="year">2006</data>
+</edge>
+<edge source="22" target="30">
+  <data key="weight">1.0</data>
+  <data key="slice">3</data>
+  <data key="year">1998</data>
+</edge>
+<edge source="23" target="26">
+  <data key="weight">0.5773502588272095</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="23" target="31">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="24" target="25">
+  <data key="weight">1.0</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="24" target="28">
+  <data key="weight">1.0</data>
+  <data key="slice">3</data>
+  <data key="year">1998</data>
+</edge>
+<edge source="24" target="30">
+  <data key="weight">1.0</data>
+  <data key="slice">3</data>
+  <data key="year">1998</data>
+</edge>
+<edge source="24" target="35">
+  <data key="weight">0.5773502588272095</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="25" target="28">
+  <data key="weight">1.0</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="25" target="30">
+  <data key="weight">0.5</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="25" target="35">
+  <data key="weight">0.5773502588272095</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="26" target="27">
+  <data key="weight">3.162277835144778E-7</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="26" target="30">
+  <data key="weight">2.2360680418387346E-7</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="26" target="31">
+  <data key="weight">0.5773502588272095</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="26" target="32">
+  <data key="weight">6.324555670289556E-7</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="26" target="34">
+  <data key="weight">7.745967423034017E-7</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="26" target="35">
+  <data key="weight">5.163977903066552E-7</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="27" target="28">
+  <data key="weight">1.0</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="27" target="30">
+  <data key="weight">1.0</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="27" target="32">
+  <data key="weight">9.999999974752427E-7</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="27" target="34">
+  <data key="weight">9.999999974752427E-7</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="27" target="35">
+  <data key="weight">9.999999974752427E-7</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="28" target="30">
+  <data key="weight">1.0</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="28" target="32">
+  <data key="weight">1.0</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="28" target="35">
+  <data key="weight">1.0</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="29" target="30">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">11</data>
+  <data key="year">2006</data>
+</edge>
+<edge source="29" target="33">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="29" target="34">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="30" target="32">
+  <data key="weight">9.999999974752427E-7</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="30" target="34">
+  <data key="weight">9.999999974752427E-7</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="30" target="35">
+  <data key="weight">9.999999974752427E-7</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="32" target="34">
+  <data key="weight">9.999999974752427E-7</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="32" target="35">
+  <data key="weight">1.0</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+<edge source="33" target="34">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="34" target="35">
+  <data key="weight">1.0</data>
+  <data key="slice">1</data>
+  <data key="year">1996</data>
+</edge>
+</graph>
+</graphml>

@@ -1,0 +1,740 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+<key id="name" for="node" attr.name="name" attr.type="string"/>
+<key id="label" for="node" attr.name="label" attr.type="string"/>
+<key id="author" for="node" attr.name="author" attr.type="string"/>
+<key id="year" for="node" attr.name="year" attr.type="string"/>
+<key id="title" for="node" attr.name="title" attr.type="string"/>
+<key id="so" for="node" attr.name="so" attr.type="string"/>
+<key id="vol" for="node" attr.name="vol" attr.type="string"/>
+<key id="page" for="node" attr.name="pg" attr.type="string"/>
+<key id="ut" for="node" attr.name="ut" attr.type="string"/>
+<key id="freq" for="node" attr.name="freq" attr.type="integer"/>
+<key id="centrality" for="node" attr.name="centrality" attr.type="double"/>
+<key id="weight" for="edge" attr.name="weight" attr.type="float"/>
+<key id="slice" for="edge" attr.name="slice" attr.type="integer"/>
+<key id="year" for="edge" attr.name="year" attr.type="string"/>
+<graph edgedefault="undirected">
+<node id="0">
+  <data key="name">Chabuk Ali</data>
+  <data key="label">Chabuk Ali,2017,SUSTAINABILITY-BASEL,9,17,DOI 10.3390/su9111932	27	Combining GIS Applications and Method of Multi-Criteria Decision-Making (AHP) for Landfill Siting in Al-Hashimiyah Qadhaa, Babylon, Iraq	ahp method;gis software;landfill site;solid waste	site selection;suitability;city;turkey;island;model</data>
+  <data key="author">Chabuk Ali,2017,SUSTAINABILITY-BASEL,9,17,DOI 10.3390/su9111932	27	Combining GIS Applications and Method of Multi-Criteria Decision-Making (AHP) for Landfill Siting in Al-Hashimiyah Qadhaa, Babylon, Iraq	ahp method;gis software;landfill site;solid waste	site selection;suitability;city;turkey;island;model</data>
+  <data key="year">2017</data>
+  <data key="title">Combining GIS Applications and Method of Multi-Criteria Decision-Making (AHP) for Landfill Siting in Al-Hashimiyah Qadhaa, Babylon, Iraq</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="1">
+  <data key="name">Segura M</data>
+  <data key="label">Segura M,2014,COMPUT ELECTRON AGR,101,13,DOI 10.1016/j.compag.2013.12.005	51	Decision support systems for forest management: A comparative analysis and assessment	decision support system;forest management;multiple criteria decision making;group decision making;optimization;simulation	carbon sequestration;risk-management;spruce budworm;wind damage;stand;optimization;model;uncertainty;strategy;ecosystem</data>
+  <data key="author">Segura M,2014,COMPUT ELECTRON AGR,101,13,DOI 10.1016/j.compag.2013.12.005	51	Decision support systems for forest management: A comparative analysis and assessment	decision support system;forest management;multiple criteria decision making;group decision making;optimization;simulation	carbon sequestration;risk-management;spruce budworm;wind damage;stand;optimization;model;uncertainty;strategy;ecosystem</data>
+  <data key="year">2014</data>
+  <data key="title">Decision support systems for forest management: A comparative analysis and assessment</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="2">
+  <data key="name">Salas lopez R</data>
+  <data key="label">Salas lopez R,2020,ISPRS INT J GEO-INF,9,21,DOI 10.3390/ijgi9110673	1	Land Suitability for Coffee (Coffea arabica) Growing in Amazonas, Peru: Integrated Use of AHP, GIS and RS	agricultural zoning;ahp-gi;caficulture;emc;land suitability;site selection	multicriteria decision-analysis;analytic hierarchy proces;climate-change;variability;equipment;selection;impact;soil;l.</data>
+  <data key="author">Salas lopez R,2020,ISPRS INT J GEO-INF,9,21,DOI 10.3390/ijgi9110673	1	Land Suitability for Coffee (Coffea arabica) Growing in Amazonas, Peru: Integrated Use of AHP, GIS and RS	agricultural zoning;ahp-gi;caficulture;emc;land suitability;site selection	multicriteria decision-analysis;analytic hierarchy proces;climate-change;variability;equipment;selection;impact;soil;l.</data>
+  <data key="year">2020</data>
+  <data key="title">Land Suitability for Coffee (Coffea arabica) Growing in Amazonas, Peru: Integrated Use of AHP, GIS and RS</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="3">
+  <data key="name">Zhang S</data>
+  <data key="label">Zhang S,2019,CITIES,85,13,DOI 10.1016/j.cities.2018.12.004	12	Public participation in the Geoweb era: Defining a typology for geo-participation in local governments	public participation;geoweb;ppgi;vgi;local government	volunteered geographic information;social media;spatial data;decision-making;gi;environment;location;system;design;management</data>
+  <data key="author">Zhang S,2019,CITIES,85,13,DOI 10.1016/j.cities.2018.12.004	12	Public participation in the Geoweb era: Defining a typology for geo-participation in local governments	public participation;geoweb;ppgi;vgi;local government	volunteered geographic information;social media;spatial data;decision-making;gi;environment;location;system;design;management</data>
+  <data key="year">2019</data>
+  <data key="title">Public participation in the Geoweb era: Defining a typology for geo-participation in local governments</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="4">
+  <data key="name">Murthy KSR</data>
+  <data key="label">Murthy KSR,2009,INT J REMOTE SENS,30,12,DOI 10.1080/01431160802468255	45	Multi-criteria decision evaluation in groundwater zones identification in Moyale-Teltele subbasin, South Ethiopia		geographical information-system;gi</data>
+  <data key="author">Murthy KSR,2009,INT J REMOTE SENS,30,12,DOI 10.1080/01431160802468255	45	Multi-criteria decision evaluation in groundwater zones identification in Moyale-Teltele subbasin, South Ethiopia		geographical information-system;gi</data>
+  <data key="year">2009</data>
+  <data key="title">Multi-criteria decision evaluation in groundwater zones identification in Moyale-Teltele subbasin, South Ethiopia</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="5">
+  <data key="name">Alkaradaghi K</data>
+  <data key="label">Alkaradaghi K,2019,SUSTAINABILITY-BASEL,11,22,DOI 10.3390/su11174530	16	Landfill Site Selection Using MCDM Methods and GIS in the Sulaimaniyah Governorate, Iraq	landfill site;gis software;mcdm method;criteria weight;suitability index	analytical hierarchy proces;geographic information-system;solid-waste management;ahp;criteria;turkey;suitability;disposal;facility;surface</data>
+  <data key="author">Alkaradaghi K,2019,SUSTAINABILITY-BASEL,11,22,DOI 10.3390/su11174530	16	Landfill Site Selection Using MCDM Methods and GIS in the Sulaimaniyah Governorate, Iraq	landfill site;gis software;mcdm method;criteria weight;suitability index	analytical hierarchy proces;geographic information-system;solid-waste management;ahp;criteria;turkey;suitability;disposal;facility;surface</data>
+  <data key="year">2019</data>
+  <data key="title">Landfill Site Selection Using MCDM Methods and GIS in the Sulaimaniyah Governorate, Iraq</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="6">
+  <data key="name">Feyz S</data>
+  <data key="label">Feyz S,2019,SUSTAIN CITIES SOC,47,12,DOI 10.1016/j.scs.2019.101513	29	Multi-criteria decision analysis FANP based on GIS for siting municipal solid waste incineration power plant in the north of Iran	municipal solid waste incineration;site selection;fuzzy analytic network process (fanp);dematel techniquee;rasht	critical success factor;network process approach;site selection;project-management;information-system;dematel-anp;fuzzy-ahp;framework;landfill;model</data>
+  <data key="author">Feyz S,2019,SUSTAIN CITIES SOC,47,12,DOI 10.1016/j.scs.2019.101513	29	Multi-criteria decision analysis FANP based on GIS for siting municipal solid waste incineration power plant in the north of Iran	municipal solid waste incineration;site selection;fuzzy analytic network process (fanp);dematel techniquee;rasht	critical success factor;network process approach;site selection;project-management;information-system;dematel-anp;fuzzy-ahp;framework;landfill;model</data>
+  <data key="year">2019</data>
+  <data key="title">Multi-criteria decision analysis FANP based on GIS for siting municipal solid waste incineration power plant in the north of Iran</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="7">
+  <data key="name">Hamilton M</data>
+  <data key="label">Hamilton M,2016,INT J GEOGR INF SCI,30,20,DOI 10.1080/13658816.2016.1155214	10	Web-based geospatial multiple criteria decision analysis using open software and standards	multiple criteria decision analysis;disaster relief;open-source gi;participatory gi;web-based gi;scenario analysis	geographical information-system;multicriteria evaluation;gi</data>
+  <data key="author">Hamilton M,2016,INT J GEOGR INF SCI,30,20,DOI 10.1080/13658816.2016.1155214	10	Web-based geospatial multiple criteria decision analysis using open software and standards	multiple criteria decision analysis;disaster relief;open-source gi;participatory gi;web-based gi;scenario analysis	geographical information-system;multicriteria evaluation;gi</data>
+  <data key="year">2016</data>
+  <data key="title">Web-based geospatial multiple criteria decision analysis using open software and standards</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="8">
+  <data key="name">Wang TK</data>
+  <data key="label">Wang TK,2017,SUSTAINABILITY-BASEL,9,26,DOI 10.3390/su9020289	60	Integrated Supplier Selection Framework in a Resilient Construction Supply Chain: An Approach via Analytic Hierarchy Process (AHP) and Grey Relational Analysis (GRA)	rcsc;bim;gi;resilient supplier selection;ahp;gra	decision-support-system;multi criteria approach;order allocation;making method;model;bim;performance;management;4d;sustainability</data>
+  <data key="author">Wang TK,2017,SUSTAINABILITY-BASEL,9,26,DOI 10.3390/su9020289	60	Integrated Supplier Selection Framework in a Resilient Construction Supply Chain: An Approach via Analytic Hierarchy Process (AHP) and Grey Relational Analysis (GRA)	rcsc;bim;gi;resilient supplier selection;ahp;gra	decision-support-system;multi criteria approach;order allocation;making method;model;bim;performance;management;4d;sustainability</data>
+  <data key="year">2017</data>
+  <data key="title">Integrated Supplier Selection Framework in a Resilient Construction Supply Chain: An Approach via Analytic Hierarchy Process (AHP) and Grey Relational Analysis (GRA)</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="9">
+  <data key="name">Al-djazouli M</data>
+  <data key="label">Al-djazouli M,2021,GEOJOURNAL,86,14,DOI 10.1007/s10708-020-10160-0	10	Delineating of groundwater potential zones based on remote sensing, GIS and analytical hierarchical process: a case of Waddai, eastern Chad	eastern chad;waddai;potential zone;remote sensing;ahp;water resource	criteria decision-analysis;information-system gi;process ahp;district;aquifer;technology;subbasin;region;model</data>
+  <data key="author">Al-djazouli M,2021,GEOJOURNAL,86,14,DOI 10.1007/s10708-020-10160-0	10	Delineating of groundwater potential zones based on remote sensing, GIS and analytical hierarchical process: a case of Waddai, eastern Chad	eastern chad;waddai;potential zone;remote sensing;ahp;water resource	criteria decision-analysis;information-system gi;process ahp;district;aquifer;technology;subbasin;region;model</data>
+  <data key="year">2021</data>
+  <data key="title">Delineating of groundwater potential zones based on remote sensing, GIS and analytical hierarchical process: a case of Waddai, eastern Chad</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="10">
+  <data key="name">Zabihi H</data>
+  <data key="label">Zabihi H,2015,COMPUT ELECTRON AGR,117,13,DOI 10.1016/j.compag.2015.07.014	52	Land suitability procedure for sustainable citrus planning using the application of the analytical network process approach and GIS	citrus planning;analytic network process (anp);geographic information system (gis);land suitability;environmental factor	multicriteria decision-analysis;project selection;process anp;management;agriculture;hierarchy;system;dematel;integration;framework</data>
+  <data key="author">Zabihi H,2015,COMPUT ELECTRON AGR,117,13,DOI 10.1016/j.compag.2015.07.014	52	Land suitability procedure for sustainable citrus planning using the application of the analytical network process approach and GIS	citrus planning;analytic network process (anp);geographic information system (gis);land suitability;environmental factor	multicriteria decision-analysis;project selection;process anp;management;agriculture;hierarchy;system;dematel;integration;framework</data>
+  <data key="year">2015</data>
+  <data key="title">Land suitability procedure for sustainable citrus planning using the application of the analytical network process approach and GIS</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="11">
+  <data key="name">Zabihi H</data>
+  <data key="label">Zabihi H,2019,SUSTAINABILITY-BASEL,11,17,DOI 10.3390/su11041009	20	GIS Multi-Criteria Analysis by Ordered Weighted Averaging (OWA): Toward an Integrated Citrus Management Strategy	citrus mapping;multi-criteria analysis (mca);gi;ahp;ordered weighted averaging (owa);land evaluation	analytical hierarchy proces;land suitability analysis;use regression-model;decision-analysis;landslide susceptibility;fuzzy quantifier;aggregation;ahp;prioritization;variability</data>
+  <data key="author">Zabihi H,2019,SUSTAINABILITY-BASEL,11,17,DOI 10.3390/su11041009	20	GIS Multi-Criteria Analysis by Ordered Weighted Averaging (OWA): Toward an Integrated Citrus Management Strategy	citrus mapping;multi-criteria analysis (mca);gi;ahp;ordered weighted averaging (owa);land evaluation	analytical hierarchy proces;land suitability analysis;use regression-model;decision-analysis;landslide susceptibility;fuzzy quantifier;aggregation;ahp;prioritization;variability</data>
+  <data key="year">2019</data>
+  <data key="title">GIS Multi-Criteria Analysis by Ordered Weighted Averaging (OWA): Toward an Integrated Citrus Management Strategy</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="12">
+  <data key="name">Zerger A</data>
+  <data key="label">Zerger A,2002,ENVIRON MODELL SOFTW,17,8,DOI 10.1016/S1364-8152(01)00071-8	82	Examining GIS decision utility for natural hazard risk modelling	natural hazard;geographic information system;decision utility	error</data>
+  <data key="author">Zerger A,2002,ENVIRON MODELL SOFTW,17,8,DOI 10.1016/S1364-8152(01)00071-8	82	Examining GIS decision utility for natural hazard risk modelling	natural hazard;geographic information system;decision utility	error</data>
+  <data key="year">2002</data>
+  <data key="title">Examining GIS decision utility for natural hazard risk modelling</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="13">
+  <data key="name">Jeong JS</data>
+  <data key="label">Jeong JS,2018,J CLEAN PROD,182,12,DOI 10.1016/j.jclepro.2017.12.072	40	Optimizing the location of a biomass plant with a fuzzy-DEcision-MAking Trial and Evaluation Laboratory (F-DEMATEL) and multi-criteria spatial decision assessment for renewable energy management and long-term sustainability	optimal facility location;renewable energy;multi-criteria decision;sustainability;fuzzy logic;sensitivity analysis	geographical information-system;green supply chain;bioenergy facility;sensitivity-analysis;logistics;hybrid;spain;availability;methodology;area</data>
+  <data key="author">Jeong JS,2018,J CLEAN PROD,182,12,DOI 10.1016/j.jclepro.2017.12.072	40	Optimizing the location of a biomass plant with a fuzzy-DEcision-MAking Trial and Evaluation Laboratory (F-DEMATEL) and multi-criteria spatial decision assessment for renewable energy management and long-term sustainability	optimal facility location;renewable energy;multi-criteria decision;sustainability;fuzzy logic;sensitivity analysis	geographical information-system;green supply chain;bioenergy facility;sensitivity-analysis;logistics;hybrid;spain;availability;methodology;area</data>
+  <data key="year">2018</data>
+  <data key="title">Optimizing the location of a biomass plant with a fuzzy-DEcision-MAking Trial and Evaluation Laboratory (F-DEMATEL) and multi-criteria spatial decision assessment for renewable energy management and long-term sustainability</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="14">
+  <data key="name">Nisanci R</data>
+  <data key="label">Nisanci R,2010,SCI RES ESSAYS,5,8,DOI 	9	GIS based fire analysis and production of fire-risk maps: The Trabzon experience	trabzon;geographic information system;urban fire;spatial database	</data>
+  <data key="author">Nisanci R,2010,SCI RES ESSAYS,5,8,DOI 	9	GIS based fire analysis and production of fire-risk maps: The Trabzon experience	trabzon;geographic information system;urban fire;spatial database	</data>
+  <data key="year">2010</data>
+  <data key="title"></data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="15">
+  <data key="name">Arikan E</data>
+  <data key="label">Arikan E,2017,J CLEAN PROD,142,10,DOI 10.1016/j.jclepro.2015.10.054	67	Solid waste disposal methodology selection using multi-criteria decision making methods and an application in Turkey	fuzzy;multi criteria decision making;promethee;solid waste disposal;topsis	management;model;alternative;city;gi</data>
+  <data key="author">Arikan E,2017,J CLEAN PROD,142,10,DOI 10.1016/j.jclepro.2015.10.054	67	Solid waste disposal methodology selection using multi-criteria decision making methods and an application in Turkey	fuzzy;multi criteria decision making;promethee;solid waste disposal;topsis	management;model;alternative;city;gi</data>
+  <data key="year">2017</data>
+  <data key="title">Solid waste disposal methodology selection using multi-criteria decision making methods and an application in Turkey</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="16">
+  <data key="name">Girard L</data>
+  <data key="label">Girard L,2007,CENT EUROP J OPER RE,15,19,DOI 10.1007/s10100-007-0031-1	42	Integrated spatial assessment: a multicriteria approach to sustainable development of cultural and environmental heritage in San Marco dei Cavoti, Italy	strategic environmental assessment;integrated assessment;multiple criteria analysis;analytic hierarchy proces;geographic information system	decision-support;hierarchy proces;gi;management;risk</data>
+  <data key="author">Girard L,2007,CENT EUROP J OPER RE,15,19,DOI 10.1007/s10100-007-0031-1	42	Integrated spatial assessment: a multicriteria approach to sustainable development of cultural and environmental heritage in San Marco dei Cavoti, Italy	strategic environmental assessment;integrated assessment;multiple criteria analysis;analytic hierarchy proces;geographic information system	decision-support;hierarchy proces;gi;management;risk</data>
+  <data key="year">2007</data>
+  <data key="title">Integrated spatial assessment: a multicriteria approach to sustainable development of cultural and environmental heritage in San Marco dei Cavoti, Italy</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="17">
+  <data key="name">Musakwa W</data>
+  <data key="label">Musakwa W,2018,ENVIRON DEV SUSTAIN,20,19,DOI 10.1007/s10668-017-9989-6	15	Identifying land suitable for agricultural land reform using GIS-MCDA in South Africa	land reform;gis-mcda;agriculture;sustainable;south africa;land suitability;strategically located land	multicriteria decision-analysis;analytic hierarchy proces;suitability analysis;system;model;scale</data>
+  <data key="author">Musakwa W,2018,ENVIRON DEV SUSTAIN,20,19,DOI 10.1007/s10668-017-9989-6	15	Identifying land suitable for agricultural land reform using GIS-MCDA in South Africa	land reform;gis-mcda;agriculture;sustainable;south africa;land suitability;strategically located land	multicriteria decision-analysis;analytic hierarchy proces;suitability analysis;system;model;scale</data>
+  <data key="year">2018</data>
+  <data key="title">Identifying land suitable for agricultural land reform using GIS-MCDA in South Africa</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="18">
+  <data key="name">Phua MH</data>
+  <data key="label">Phua MH,2005,LANDSCAPE URBAN PLAN,71,16,DOI 10.1016/j.landurbplan.2004.03.004	146	A GIS-based multi-criteria decision making approach to forest conservation planning at a landscape scale: a case study in the Kinabalu Area, Sabah, Malaysia	forest conservation planning;gi;multi-criteria decision making;kinabalu	species-diversity;mount kinabalu;biodiversity;criteria;principle;management</data>
+  <data key="author">Phua MH,2005,LANDSCAPE URBAN PLAN,71,16,DOI 10.1016/j.landurbplan.2004.03.004	146	A GIS-based multi-criteria decision making approach to forest conservation planning at a landscape scale: a case study in the Kinabalu Area, Sabah, Malaysia	forest conservation planning;gi;multi-criteria decision making;kinabalu	species-diversity;mount kinabalu;biodiversity;criteria;principle;management</data>
+  <data key="year">2005</data>
+  <data key="title">A GIS-based multi-criteria decision making approach to forest conservation planning at a landscape scale: a case study in the Kinabalu Area, Sabah, Malaysia</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="19">
+  <data key="name">Wright D</data>
+  <data key="label">Wright D,2009,ANN ASSOC AM GEOGR,99,19,DOI 10.1080/00045600802686299	29	Social Power and GIS Technology: A Review and Assessment of Approaches for Natural Resource Management	environmental thought;gis and society;natural resource management;privileged knowledge;public participation;social power	geographic information-system;decision-making;conceptual-framework;public involvement;science;knowledge;sustainability;implementation;scientist;diffusion</data>
+  <data key="author">Wright D,2009,ANN ASSOC AM GEOGR,99,19,DOI 10.1080/00045600802686299	29	Social Power and GIS Technology: A Review and Assessment of Approaches for Natural Resource Management	environmental thought;gis and society;natural resource management;privileged knowledge;public participation;social power	geographic information-system;decision-making;conceptual-framework;public involvement;science;knowledge;sustainability;implementation;scientist;diffusion</data>
+  <data key="year">2009</data>
+  <data key="title">Social Power and GIS Technology: A Review and Assessment of Approaches for Natural Resource Management</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="20">
+  <data key="name">Malczewski J</data>
+  <data key="label">Malczewski J,2006,INT J GEOGR INF SCI,20,24,DOI 10.1080/13658810600661508	973	GIS-based multicriteria decision analysis: a survey of the literature	gi;multicriteria decision analysis	geographical information-system;site-search problem;support-system;suitability assessment;spatial optimization;genetic algorithm;hierarchy proces;location problem;integrated gi;management</data>
+  <data key="author">Malczewski J,2006,INT J GEOGR INF SCI,20,24,DOI 10.1080/13658810600661508	973	GIS-based multicriteria decision analysis: a survey of the literature	gi;multicriteria decision analysis	geographical information-system;site-search problem;support-system;suitability assessment;spatial optimization;genetic algorithm;hierarchy proces;location problem;integrated gi;management</data>
+  <data key="year">2006</data>
+  <data key="title">GIS-based multicriteria decision analysis: a survey of the literature</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="21">
+  <data key="name">Pamucar D</data>
+  <data key="label">Pamucar D,2017,SUSTAINABILITY-BASEL,9,23,DOI 10.3390/su9081315	70	Location Selection for Wind Farms Using GIS Multi-Criteria Hybrid Model: An Approach Based on Fuzzy and Rough Numbers	gi;rough bwm;rough mairca;renewable energy;rough number	decision-making method;site selection;suitability assessment;worst method;dematel;system;power;anp;ohio;uk</data>
+  <data key="author">Pamucar D,2017,SUSTAINABILITY-BASEL,9,23,DOI 10.3390/su9081315	70	Location Selection for Wind Farms Using GIS Multi-Criteria Hybrid Model: An Approach Based on Fuzzy and Rough Numbers	gi;rough bwm;rough mairca;renewable energy;rough number	decision-making method;site selection;suitability assessment;worst method;dematel;system;power;anp;ohio;uk</data>
+  <data key="year">2017</data>
+  <data key="title">Location Selection for Wind Farms Using GIS Multi-Criteria Hybrid Model: An Approach Based on Fuzzy and Rough Numbers</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="22">
+  <data key="name">Nuthammachot N</data>
+  <data key="label">Nuthammachot N,2021,GEOCARTO INT,36,14,DOI 10.1080/10106049.2019.1611946	11	A GIS- and AHP-based approach to map fire risk: a case study of Kuan Kreng peat swamp forest, Thailand	fire risk;peat swamp;geographical information system;multiple criteria decision making;analytic hierarchy proces	analytic hierarchy proces;kathmandu metropolitan city;fuzzy ahp;model</data>
+  <data key="author">Nuthammachot N,2021,GEOCARTO INT,36,14,DOI 10.1080/10106049.2019.1611946	11	A GIS- and AHP-based approach to map fire risk: a case study of Kuan Kreng peat swamp forest, Thailand	fire risk;peat swamp;geographical information system;multiple criteria decision making;analytic hierarchy proces	analytic hierarchy proces;kathmandu metropolitan city;fuzzy ahp;model</data>
+  <data key="year">2021</data>
+  <data key="title">A GIS- and AHP-based approach to map fire risk: a case study of Kuan Kreng peat swamp forest, Thailand</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="23">
+  <data key="name">Ventura SJ</data>
+  <data key="label">Ventura SJ,1995,PUBLIC ADMIN REV,55,7,DOI 10.2307/976770	43	THE USE OF GEOGRAPHIC INFORMATION-SYSTEMS IN LOCAL-GOVERNMENT		</data>
+  <data key="author">Ventura SJ,1995,PUBLIC ADMIN REV,55,7,DOI 10.2307/976770	43	THE USE OF GEOGRAPHIC INFORMATION-SYSTEMS IN LOCAL-GOVERNMENT		</data>
+  <data key="year">1995</data>
+  <data key="title"></data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="24">
+  <data key="name">Erharuyi N</data>
+  <data key="label">Erharuyi N,2003,GEOGRAPHY,88,7,DOI 	4	Mobile geographic information handling technologies to support disaster management		</data>
+  <data key="author">Erharuyi N,2003,GEOGRAPHY,88,7,DOI 	4	Mobile geographic information handling technologies to support disaster management		</data>
+  <data key="year">2003</data>
+  <data key="title"></data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="25">
+  <data key="name">Song Y</data>
+  <data key="label">Song Y,2017,ISPRS INT J GEO-INF,6,32,DOI 10.3390/ijgi6120397	70	Trends and Opportunities of BIM-GIS Integration in the Architecture, Engineering and Construction Industry: A Review from a Spatio-Temporal Statistical Perspective	bim;gi;bim-gis integration;aec;spatio-temporal statistics;smart sustainable city	geographic information-system;smart sustainable city;carbon labeling scheme;facility management;modeling bim;risk-assessment;climate-change;lidar data;3d;framework</data>
+  <data key="author">Song Y,2017,ISPRS INT J GEO-INF,6,32,DOI 10.3390/ijgi6120397	70	Trends and Opportunities of BIM-GIS Integration in the Architecture, Engineering and Construction Industry: A Review from a Spatio-Temporal Statistical Perspective	bim;gi;bim-gis integration;aec;spatio-temporal statistics;smart sustainable city	geographic information-system;smart sustainable city;carbon labeling scheme;facility management;modeling bim;risk-assessment;climate-change;lidar data;3d;framework</data>
+  <data key="year">2017</data>
+  <data key="title">Trends and Opportunities of BIM-GIS Integration in the Architecture, Engineering and Construction Industry: A Review from a Spatio-Temporal Statistical Perspective</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="26">
+  <data key="name">Mccall MK</data>
+  <data key="label">Mccall MK,2005,GEOGR J,171,17,DOI 10.1111/j.1475-4959.2005.00173.x	121	Assessing participatory GIS for community-based natural resource management: claiming community forests in Cameroon	cameroon;participatory gi;good governance;community forest management;participatory spatial planning	kalimantan;indonesia;system</data>
+  <data key="author">Mccall MK,2005,GEOGR J,171,17,DOI 10.1111/j.1475-4959.2005.00173.x	121	Assessing participatory GIS for community-based natural resource management: claiming community forests in Cameroon	cameroon;participatory gi;good governance;community forest management;participatory spatial planning	kalimantan;indonesia;system</data>
+  <data key="year">2005</data>
+  <data key="title">Assessing participatory GIS for community-based natural resource management: claiming community forests in Cameroon</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="27">
+  <data key="name">Maslov N</data>
+  <data key="label">Maslov N,2014,ISPRS INT J GEO-INF,3,19,DOI 10.3390/ijgi3020781	9	A Geographical-Based Multi-Criteria Approach for Marine Energy Farm Planning	marine energy;gi;multi-criteria analysis;site evaluation;decision-aid system;electre iii;genetic algorithm	decision-making;management</data>
+  <data key="author">Maslov N,2014,ISPRS INT J GEO-INF,3,19,DOI 10.3390/ijgi3020781	9	A Geographical-Based Multi-Criteria Approach for Marine Energy Farm Planning	marine energy;gi;multi-criteria analysis;site evaluation;decision-aid system;electre iii;genetic algorithm	decision-making;management</data>
+  <data key="year">2014</data>
+  <data key="title">A Geographical-Based Multi-Criteria Approach for Marine Energy Farm Planning</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="28">
+  <data key="name">Morea Hua</data>
+  <data key="label">Morea Hua,2020,APPL GEOMAT,12,14,DOI 10.1007/s12518-020-00315-6	3	Multi-criteria decision approach to identify flood vulnerability zones using geospatial technology in the Kemp-Welch Catchment, Central Province, Papua New Guinea	flood;remote sensing;geographical information system;papua new guinea;mapping;mcda;ahp;wlc	</data>
+  <data key="author">Morea Hua,2020,APPL GEOMAT,12,14,DOI 10.1007/s12518-020-00315-6	3	Multi-criteria decision approach to identify flood vulnerability zones using geospatial technology in the Kemp-Welch Catchment, Central Province, Papua New Guinea	flood;remote sensing;geographical information system;papua new guinea;mapping;mcda;ahp;wlc	</data>
+  <data key="year">2020</data>
+  <data key="title"></data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="29">
+  <data key="name">Zyoud S</data>
+  <data key="label">Zyoud S,2017,EXPERT SYST APPL,78,24,DOI 10.1016/j.eswa.2017.02.016	173	A bibliometric-based survey on AHP and TOPSIS techniques	multiple criteria decision analysis;scopus;impact factor;operation research;citation;bibliometric map	analytic hierarchy proces;multicriteria decision-making;geographical information-system;global research trend;hybrid mcdm model;multiple-criteria;fuzzy topsis;supplier selection;health-care;google-scholar</data>
+  <data key="author">Zyoud S,2017,EXPERT SYST APPL,78,24,DOI 10.1016/j.eswa.2017.02.016	173	A bibliometric-based survey on AHP and TOPSIS techniques	multiple criteria decision analysis;scopus;impact factor;operation research;citation;bibliometric map	analytic hierarchy proces;multicriteria decision-making;geographical information-system;global research trend;hybrid mcdm model;multiple-criteria;fuzzy topsis;supplier selection;health-care;google-scholar</data>
+  <data key="year">2017</data>
+  <data key="title">A bibliometric-based survey on AHP and TOPSIS techniques</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="30">
+  <data key="name">Wang Yi</data>
+  <data key="label">Wang Yi,2019,REMOTE SENS-BASEL,11,31,DOI 10.3390/rs11010062	43	A Hybrid GIS Multi-Criteria Decision-Making Method for Flood Susceptibility Mapping at Shangyou, China	flood susceptibility;gis modeling;multi-criteria decision-making;interval rough number;expert knowledge	fuzzy inference system;data mining technique;climate-change;spatial prediction;hydrodynamic model;naive baye;dematel;hazard;county;impact</data>
+  <data key="author">Wang Yi,2019,REMOTE SENS-BASEL,11,31,DOI 10.3390/rs11010062	43	A Hybrid GIS Multi-Criteria Decision-Making Method for Flood Susceptibility Mapping at Shangyou, China	flood susceptibility;gis modeling;multi-criteria decision-making;interval rough number;expert knowledge	fuzzy inference system;data mining technique;climate-change;spatial prediction;hydrodynamic model;naive baye;dematel;hazard;county;impact</data>
+  <data key="year">2019</data>
+  <data key="title">A Hybrid GIS Multi-Criteria Decision-Making Method for Flood Susceptibility Mapping at Shangyou, China</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="31">
+  <data key="name">Xie J</data>
+  <data key="label">Xie J,2017,ENVIRON MODELL SOFTW,95,13,DOI 10.1016/j.envsoft.2017.06.027	48	An integrated assessment of urban flooding mitigation strategies for robust decision making	drainage system;hydrologic model;low impact development;urban flooding	low impact development;management-practice;network;runoff;model;system;performance;simulation;green;area</data>
+  <data key="author">Xie J,2017,ENVIRON MODELL SOFTW,95,13,DOI 10.1016/j.envsoft.2017.06.027	48	An integrated assessment of urban flooding mitigation strategies for robust decision making	drainage system;hydrologic model;low impact development;urban flooding	low impact development;management-practice;network;runoff;model;system;performance;simulation;green;area</data>
+  <data key="year">2017</data>
+  <data key="title">An integrated assessment of urban flooding mitigation strategies for robust decision making</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="32">
+  <data key="name">Jankowski P</data>
+  <data key="label">Jankowski P,2001,ANN ASSOC AM GEOGR,91,23,DOI 10.1111/0004-5608.00233	116	GIS-supported collaborative decision making: Results of an experiment	collaboration;gi;group;site selection;spatial decision support;stakeholder	geographical information-system;organization;management;technology</data>
+  <data key="author">Jankowski P,2001,ANN ASSOC AM GEOGR,91,23,DOI 10.1111/0004-5608.00233	116	GIS-supported collaborative decision making: Results of an experiment	collaboration;gi;group;site selection;spatial decision support;stakeholder	geographical information-system;organization;management;technology</data>
+  <data key="year">2001</data>
+  <data key="title">GIS-supported collaborative decision making: Results of an experiment</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="33">
+  <data key="name">Veronesi F</data>
+  <data key="label">Veronesi F,2017,APPL GEOGR,83,8,DOI 10.1016/j.apgeog.2017.04.001	27	Automatic selection of weights for GIS-based multicriteria decision analysis: site selection of transmission towers as a case study	multicriteria decision analysis;transmission line siting;statistical analysis;geographic information system	geographical information-system;land suitability evaluation;analytic hierarchy proces;natural-resource;uncertainty;sensitivity;management</data>
+  <data key="author">Veronesi F,2017,APPL GEOGR,83,8,DOI 10.1016/j.apgeog.2017.04.001	27	Automatic selection of weights for GIS-based multicriteria decision analysis: site selection of transmission towers as a case study	multicriteria decision analysis;transmission line siting;statistical analysis;geographic information system	geographical information-system;land suitability evaluation;analytic hierarchy proces;natural-resource;uncertainty;sensitivity;management</data>
+  <data key="year">2017</data>
+  <data key="title">Automatic selection of weights for GIS-based multicriteria decision analysis: site selection of transmission towers as a case study</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="34">
+  <data key="name">Yousefi H</data>
+  <data key="label">Yousefi H,2018,SUSTAINABILITY-BASEL,10,16,DOI 10.3390/su10041107	15	Landfill Site Selection Using a Multi-Criteria Decision-Making Method: A Case Study of the Salafcheghan Special Economic Zone, Iran	site selection;industrial waste;geographical information system (gis);index overlay;analytical hierarchy process (ahp)	municipal solid-waste;geographic information-system;analytic network proces;hierarchy proces;support-system;gi;environment;management;disposal;province</data>
+  <data key="author">Yousefi H,2018,SUSTAINABILITY-BASEL,10,16,DOI 10.3390/su10041107	15	Landfill Site Selection Using a Multi-Criteria Decision-Making Method: A Case Study of the Salafcheghan Special Economic Zone, Iran	site selection;industrial waste;geographical information system (gis);index overlay;analytical hierarchy process (ahp)	municipal solid-waste;geographic information-system;analytic network proces;hierarchy proces;support-system;gi;environment;management;disposal;province</data>
+  <data key="year">2018</data>
+  <data key="title">Landfill Site Selection Using a Multi-Criteria Decision-Making Method: A Case Study of the Salafcheghan Special Economic Zone, Iran</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="35">
+  <data key="name">Wharton PS</data>
+  <data key="label">Wharton PS,2008,COMPUT ELECTRON AGR,61,13,DOI 10.1016/j.compag.2007.10.002	28	A web-based interactive system for risk management of potato late blight in Michigan	phytophthora infestan;risk mitigation;expert system;crop model;google map;relational database	host-plant resistance;great-lakes region;phytophthora-infestan;fungicide application;reduced rate;leaf wetness;forecast;duration;frequency;epidemics</data>
+  <data key="author">Wharton PS,2008,COMPUT ELECTRON AGR,61,13,DOI 10.1016/j.compag.2007.10.002	28	A web-based interactive system for risk management of potato late blight in Michigan	phytophthora infestan;risk mitigation;expert system;crop model;google map;relational database	host-plant resistance;great-lakes region;phytophthora-infestan;fungicide application;reduced rate;leaf wetness;forecast;duration;frequency;epidemics</data>
+  <data key="year">2008</data>
+  <data key="title">A web-based interactive system for risk management of potato late blight in Michigan</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="36">
+  <data key="name">Dedeoglu M</data>
+  <data key="label">Dedeoglu M,2019,COMPUT ELECTRON AGR,167,15,DOI 10.1016/j.compag.2019.105062	19	Generating of land suitability index for wheat with hybrid system aproach using AHP and GIS	analytic hierarchy proces;crop model;gi;land suitability;wheat	multicriteria decision-analysis;soil quality;fuzzy quantifier;yield assessment;management;province;region;classification;requirement;cultivation</data>
+  <data key="author">Dedeoglu M,2019,COMPUT ELECTRON AGR,167,15,DOI 10.1016/j.compag.2019.105062	19	Generating of land suitability index for wheat with hybrid system aproach using AHP and GIS	analytic hierarchy proces;crop model;gi;land suitability;wheat	multicriteria decision-analysis;soil quality;fuzzy quantifier;yield assessment;management;province;region;classification;requirement;cultivation</data>
+  <data key="year">2019</data>
+  <data key="title">Generating of land suitability index for wheat with hybrid system aproach using AHP and GIS</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="37">
+  <data key="name">Das N</data>
+  <data key="label">Das N,2020,ENVIRON DEV SUSTAIN,22,25,DOI 10.1007/s10668-018-0227-7	17	Application of multi-criteria decision making technique for the assessment of groundwater potential zones: a study on Birbhum district, West Bengal, India	analytic hierarchy proces;gi;remote sensing;groundwater potential map;roc curve	analytic hierarchy proces;information-system;frequency ratio;tamil-nadu;gi;delineation;basin;identification;accuracy;province</data>
+  <data key="author">Das N,2020,ENVIRON DEV SUSTAIN,22,25,DOI 10.1007/s10668-018-0227-7	17	Application of multi-criteria decision making technique for the assessment of groundwater potential zones: a study on Birbhum district, West Bengal, India	analytic hierarchy proces;gi;remote sensing;groundwater potential map;roc curve	analytic hierarchy proces;information-system;frequency ratio;tamil-nadu;gi;delineation;basin;identification;accuracy;province</data>
+  <data key="year">2020</data>
+  <data key="title">Application of multi-criteria decision making technique for the assessment of groundwater potential zones: a study on Birbhum district, West Bengal, India</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="38">
+  <data key="name">Fang S</data>
+  <data key="label">Fang S,2014,IEEE T IND INFORM,10,10,DOI 10.1109/TII.2014.2302638	244	An Integrated System for Regional Environmental Monitoring and Management Based on Internet of Things	big data;climate change;cloud computing;enterprise system;environmental monitoring and management;e-science;geoinformatics;industrial informatics;internet of things (iot);system integration	iot;service;design;architecture;framework;mobile</data>
+  <data key="author">Fang S,2014,IEEE T IND INFORM,10,10,DOI 10.1109/TII.2014.2302638	244	An Integrated System for Regional Environmental Monitoring and Management Based on Internet of Things	big data;climate change;cloud computing;enterprise system;environmental monitoring and management;e-science;geoinformatics;industrial informatics;internet of things (iot);system integration	iot;service;design;architecture;framework;mobile</data>
+  <data key="year">2014</data>
+  <data key="title">An Integrated System for Regional Environmental Monitoring and Management Based on Internet of Things</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="39">
+  <data key="name">Haskew J</data>
+  <data key="label">Haskew J,2015,PLOS ONE,10,11,DOI 10.1371/journal.pone.0135362	8	Use of Mobile Information Technology during Planning, Implementation and Evaluation of a Polio Campaign in South Sudan		health</data>
+  <data key="author">Haskew J,2015,PLOS ONE,10,11,DOI 10.1371/journal.pone.0135362	8	Use of Mobile Information Technology during Planning, Implementation and Evaluation of a Polio Campaign in South Sudan		health</data>
+  <data key="year">2015</data>
+  <data key="title">Use of Mobile Information Technology during Planning, Implementation and Evaluation of a Polio Campaign in South Sudan</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="40">
+  <data key="name">Macdonald ML</data>
+  <data key="label">Macdonald ML,1996,COMPUT ENVIRON URBAN,20,17,DOI 10.1016/S0198-9715(96)00006-3	49	A multi-attribute spatial decision support system for solid waste planning		</data>
+  <data key="author">Macdonald ML,1996,COMPUT ENVIRON URBAN,20,17,DOI 10.1016/S0198-9715(96)00006-3	49	A multi-attribute spatial decision support system for solid waste planning		</data>
+  <data key="year">1996</data>
+  <data key="title"></data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="41">
+  <data key="name">Store R</data>
+  <data key="label">Store R,2001,LANDSCAPE URBAN PLAN,55,15,DOI 10.1016/S0169-2046(01)00120-7	286	Integrating spatial multi-criteria evaluation and expert knowledge for GIS-based habitat suitability modelling	habitat suitability modelling;multi-criteria evaluation;geographical information system;expert knowledge;sensitivity analysis;skelerocutis odora	geographical information-system;decision-making</data>
+  <data key="author">Store R,2001,LANDSCAPE URBAN PLAN,55,15,DOI 10.1016/S0169-2046(01)00120-7	286	Integrating spatial multi-criteria evaluation and expert knowledge for GIS-based habitat suitability modelling	habitat suitability modelling;multi-criteria evaluation;geographical information system;expert knowledge;sensitivity analysis;skelerocutis odora	geographical information-system;decision-making</data>
+  <data key="year">2001</data>
+  <data key="title">Integrating spatial multi-criteria evaluation and expert knowledge for GIS-based habitat suitability modelling</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="42">
+  <data key="name">Jaziri W</data>
+  <data key="label">Jaziri W,2017,COMPUT ELECTRON AGR,143,8,DOI 10.1016/j.compag.2017.10.013	2	Using GIS and multicriteria decision aid to optimize the direction of trees cutting in the forest ecosystem: A case study	gi;optimization;forest ecosystem;direction of trees apos; cutting;cost-effective;ecologically-aware	geographical information-system;of-the-art;multiobjective optimization;support-system;allocation;algorithm;framework;model</data>
+  <data key="author">Jaziri W,2017,COMPUT ELECTRON AGR,143,8,DOI 10.1016/j.compag.2017.10.013	2	Using GIS and multicriteria decision aid to optimize the direction of trees cutting in the forest ecosystem: A case study	gi;optimization;forest ecosystem;direction of trees' cutting;cost-effective;ecologically-aware	geographical information-system;of-the-art;multiobjective optimization;support-system;allocation;algorithm;framework;model</data>
+  <data key="year">2017</data>
+  <data key="title">Using GIS and multicriteria decision aid to optimize the direction of trees cutting in the forest ecosystem: A case study</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="43">
+  <data key="name">Kabak M</data>
+  <data key="label">Kabak M,2018,J CLEAN PROD,201,12,DOI 10.1016/j.jclepro.2018.08.033	55	A GIS-based MCDM approach for the evaluation of bike-share stations	ahp;bike-share station;geographic information system;moora;site selection	decision-making;fuzzy environment;multimoora method;site selection;location;network;optimization;methodology;management;turkey</data>
+  <data key="author">Kabak M,2018,J CLEAN PROD,201,12,DOI 10.1016/j.jclepro.2018.08.033	55	A GIS-based MCDM approach for the evaluation of bike-share stations	ahp;bike-share station;geographic information system;moora;site selection	decision-making;fuzzy environment;multimoora method;site selection;location;network;optimization;methodology;management;turkey</data>
+  <data key="year">2018</data>
+  <data key="title">A GIS-based MCDM approach for the evaluation of bike-share stations</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="44">
+  <data key="name">Keenan PB</data>
+  <data key="label">Keenan PB,1998,DECIS SUPPORT SYST,22,7,DOI 10.1016/S0167-9236(97)00054-7	59	Spatial decision support systems for vehicle routing	vehicle routing;decision support system;geographic information system;spatial decision support system	</data>
+  <data key="author">Keenan PB,1998,DECIS SUPPORT SYST,22,7,DOI 10.1016/S0167-9236(97)00054-7	59	Spatial decision support systems for vehicle routing	vehicle routing;decision support system;geographic information system;spatial decision support system	</data>
+  <data key="year">1998</data>
+  <data key="title"></data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="45">
+  <data key="name">Chang MS</data>
+  <data key="label">Chang MS,2006,,0,3,DOI 	0	A scenario planning approach for flood emergency logistics preparation problem under uncertainty	emergency facility location;rescue resource allocation;rescue equipment distribution;scenario planning	</data>
+  <data key="author">Chang MS,2006,,0,3,DOI 	0	A scenario planning approach for flood emergency logistics preparation problem under uncertainty	emergency facility location;rescue resource allocation;rescue equipment distribution;scenario planning	</data>
+  <data key="year">2006</data>
+  <data key="title"></data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="46">
+  <data key="name">Jelokhani-niaraki M</data>
+  <data key="label">Jelokhani-niaraki M,2015,INT J GEOGR INF SCI,29,18,DOI 10.1080/13658816.2014.947614	17	The decision task complexity and information acquisition strategies in GIS-MCDA	decision task complexity;information acquisition behavior;gis-mcda;site selection problem	multicriteria evaluation;support-system;technology;search;impact;model;ds;map</data>
+  <data key="author">Jelokhani-niaraki M,2015,INT J GEOGR INF SCI,29,18,DOI 10.1080/13658816.2014.947614	17	The decision task complexity and information acquisition strategies in GIS-MCDA	decision task complexity;information acquisition behavior;gis-mcda;site selection problem	multicriteria evaluation;support-system;technology;search;impact;model;ds;map</data>
+  <data key="year">2015</data>
+  <data key="title">The decision task complexity and information acquisition strategies in GIS-MCDA</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="47">
+  <data key="name">Torabi moghadam S</data>
+  <data key="label">Torabi moghadam S,2019,BUILD ENVIRON,163,25,DOI 10.1016/j.buildenv.2019.106233	14	An interactive multi-criteria spatial decision support system for energy retrofitting of building stocks using CommuntiyVIZ to support urban energy planning	urban building energy retrofitting planning;interactive spatial decision support system;multicriteria;communityviz	methodology;consumption;aid;performance;management;sector;model</data>
+  <data key="author">Torabi moghadam S,2019,BUILD ENVIRON,163,25,DOI 10.1016/j.buildenv.2019.106233	14	An interactive multi-criteria spatial decision support system for energy retrofitting of building stocks using CommuntiyVIZ to support urban energy planning	urban building energy retrofitting planning;interactive spatial decision support system;multicriteria;communityviz	methodology;consumption;aid;performance;management;sector;model</data>
+  <data key="year">2019</data>
+  <data key="title">An interactive multi-criteria spatial decision support system for energy retrofitting of building stocks using CommuntiyVIZ to support urban energy planning</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="48">
+  <data key="name">Argent RM</data>
+  <data key="label">Argent RM,2004,ENVIRON MODELL SOFTW,19,16,DOI 10.1016/S1364-8152(03)00150-6	219	An overview of model integration for environmental application - components, frameworks and semantics	model integration;component-based modelling;modelling framework	decision-support;resources management;information-system;gi;water;pollution;simulation;ecology;reuse</data>
+  <data key="author">Argent RM,2004,ENVIRON MODELL SOFTW,19,16,DOI 10.1016/S1364-8152(03)00150-6	219	An overview of model integration for environmental application - components, frameworks and semantics	model integration;component-based modelling;modelling framework	decision-support;resources management;information-system;gi;water;pollution;simulation;ecology;reuse</data>
+  <data key="year">2004</data>
+  <data key="title">An overview of model integration for environmental application - components, frameworks and semantics</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="49">
+  <data key="name">Arciniegas G</data>
+  <data key="label">Arciniegas G,2012,LANDSCAPE URBAN PLAN,107,11,DOI 10.1016/j.landurbplan.2012.06.004	59	Spatial decision support for collaborative land use planning workshops	spatial decision support system;collaborative workshop;land use planning;gi;multicriteria analysis	geographic information-system;multicriteria analysis;public-participation;water management;use allocation;netherland;visualization;landscape;tool</data>
+  <data key="author">Arciniegas G,2012,LANDSCAPE URBAN PLAN,107,11,DOI 10.1016/j.landurbplan.2012.06.004	59	Spatial decision support for collaborative land use planning workshops	spatial decision support system;collaborative workshop;land use planning;gi;multicriteria analysis	geographic information-system;multicriteria analysis;public-participation;water management;use allocation;netherland;visualization;landscape;tool</data>
+  <data key="year">2012</data>
+  <data key="title">Spatial decision support for collaborative land use planning workshops</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="50">
+  <data key="name">Arabameri A</data>
+  <data key="label">Arabameri A,2020,REMOTE SENS-BASEL,12,27,DOI 10.3390/rs12030490	29	Novel Ensemble of MCDM-Artificial Intelligence Techniques for Groundwater-Potential Mapping in Arid and Semi-Arid Regions (Iran)	modeling;random forest;frequency ration;vikor model;bastam watershed	multicriteria decision-making;evidential belief function;boosted regression tree;random forest model;remote-sensing data;weights-of-evidence;logistic-regression;frequency ratio;information-system;spatial prediction</data>
+  <data key="author">Arabameri A,2020,REMOTE SENS-BASEL,12,27,DOI 10.3390/rs12030490	29	Novel Ensemble of MCDM-Artificial Intelligence Techniques for Groundwater-Potential Mapping in Arid and Semi-Arid Regions (Iran)	modeling;random forest;frequency ration;vikor model;bastam watershed	multicriteria decision-making;evidential belief function;boosted regression tree;random forest model;remote-sensing data;weights-of-evidence;logistic-regression;frequency ratio;information-system;spatial prediction</data>
+  <data key="year">2020</data>
+  <data key="title">Novel Ensemble of MCDM-Artificial Intelligence Techniques for Groundwater-Potential Mapping in Arid and Semi-Arid Regions (Iran)</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="51">
+  <data key="name">Voinov A</data>
+  <data key="label">Voinov A,2016,ENVIRON MODELL SOFTW,77,25,DOI 10.1016/j.envsoft.2015.11.016	247	Modelling with stakeholders - Next generation	citizen science;social media;serious game;crowdsourcing;bias;uncertainty	geographic information-system;collaborative decision-making;climate-change adaptation;10 iterative step;integrated assessment;participatory processe;public-participation;watershed management;knowledge system;local knowledge</data>
+  <data key="author">Voinov A,2016,ENVIRON MODELL SOFTW,77,25,DOI 10.1016/j.envsoft.2015.11.016	247	Modelling with stakeholders - Next generation	citizen science;social media;serious game;crowdsourcing;bias;uncertainty	geographic information-system;collaborative decision-making;climate-change adaptation;10 iterative step;integrated assessment;participatory processe;public-participation;watershed management;knowledge system;local knowledge</data>
+  <data key="year">2016</data>
+  <data key="title">Modelling with stakeholders - Next generation</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<node id="52">
+  <data key="name">Ali SA</data>
+  <data key="label">Ali SA,2019,SPAT INF RES,27,22,DOI 10.1007/s41324-019-00242-8	7	Mapping of mosquito-borne diseases in Kolkata Municipal Corporation using GIS and AHP based decision making approach	mosquito-borne disease;kmc;environmental factor;gi;ahp;detection of vulnerable zone	water index ndwi;malaria transmission;larval habitat;risk-assessment;urban;parameter;landscape;feature;vector;climate</data>
+  <data key="author">Ali SA,2019,SPAT INF RES,27,22,DOI 10.1007/s41324-019-00242-8	7	Mapping of mosquito-borne diseases in Kolkata Municipal Corporation using GIS and AHP based decision making approach	mosquito-borne disease;kmc;environmental factor;gi;ahp;detection of vulnerable zone	water index ndwi;malaria transmission;larval habitat;risk-assessment;urban;parameter;landscape;feature;vector;climate</data>
+  <data key="year">2019</data>
+  <data key="title">Mapping of mosquito-borne diseases in Kolkata Municipal Corporation using GIS and AHP based decision making approach</data>
+  <data key="so"></data>
+  <data key="vol"></data>
+  <data key="page"></data>
+  <data key="ut"></data>
+  <data key="freq">0</data>
+</node>
+<edge source="0" target="8">
+  <data key="weight">0.9931972622871399</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="2" target="28">
+  <data key="weight">0.9921259880065918</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="5" target="6">
+  <data key="weight">0.9921875</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="8" target="29">
+  <data key="weight">0.9921568632125854</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="11" target="30">
+  <data key="weight">0.9936708807945251</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="11" target="36">
+  <data key="weight">0.9712643623352051</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="11" target="52">
+  <data key="weight">0.9921875</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="13" target="17">
+  <data key="weight">0.991525411605835</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="15" target="29">
+  <data key="weight">0.9953271150588989</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="17" target="43">
+  <data key="weight">0.9900990128517151</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="21" target="33">
+  <data key="weight">0.9913793206214905</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="25" target="29">
+  <data key="weight">0.9975369572639465</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="29" target="33">
+  <data key="weight">9.954338073730468E-7</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="32" target="41">
+  <data key="weight">0.982300877571106</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="33" target="42">
+  <data key="weight">0.9772727489471436</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="34" target="43">
+  <data key="weight">0.9888888597488403</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="37" target="50">
+  <data key="weight">0.9638554453849792</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+</graph>
+</graphml>

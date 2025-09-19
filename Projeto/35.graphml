@@ -1,0 +1,609 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+<key id="name" for="node" attr.name="name" attr.type="string"/>
+<key id="label" for="node" attr.name="label" attr.type="string"/>
+<key id="author" for="node" attr.name="author" attr.type="string"/>
+<key id="year" for="node" attr.name="year" attr.type="string"/>
+<key id="title" for="node" attr.name="title" attr.type="string"/>
+<key id="so" for="node" attr.name="so" attr.type="string"/>
+<key id="vol" for="node" attr.name="vol" attr.type="string"/>
+<key id="page" for="node" attr.name="pg" attr.type="string"/>
+<key id="ut" for="node" attr.name="ut" attr.type="string"/>
+<key id="freq" for="node" attr.name="freq" attr.type="integer"/>
+<key id="centrality" for="node" attr.name="centrality" attr.type="double"/>
+<key id="weight" for="edge" attr.name="weight" attr.type="float"/>
+<key id="slice" for="edge" attr.name="slice" attr.type="integer"/>
+<key id="year" for="edge" attr.name="year" attr.type="string"/>
+<graph edgedefault="undirected">
+<node id="0">
+  <data key="name">CANADA</data>
+  <data key="label">CANADA</data>
+  <data key="author">CANADA</data>
+  <data key="year">2006</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="1">
+  <data key="name">TAIWAN</data>
+  <data key="label">TAIWAN</data>
+  <data key="author">TAIWAN</data>
+  <data key="year">2006</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="2">
+  <data key="name">TURKEY</data>
+  <data key="label">TURKEY</data>
+  <data key="author">TURKEY</data>
+  <data key="year">2010</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">4</data>
+</node>
+<node id="3">
+  <data key="name">VIETNAM</data>
+  <data key="label">VIETNAM</data>
+  <data key="author">VIETNAM</data>
+  <data key="year">2018</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="4">
+  <data key="name">SOUTH AFRICA</data>
+  <data key="label">SOUTH AFRICA</data>
+  <data key="author">SOUTH AFRICA</data>
+  <data key="year">2018</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="5">
+  <data key="name">NEW ZEALAND</data>
+  <data key="label">NEW ZEALAND</data>
+  <data key="author">NEW ZEALAND</data>
+  <data key="year">2015</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="6">
+  <data key="name">FRANCE</data>
+  <data key="label">FRANCE</data>
+  <data key="author">FRANCE</data>
+  <data key="year">2014</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="7">
+  <data key="name">SERBIA</data>
+  <data key="label">SERBIA</data>
+  <data key="author">SERBIA</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="8">
+  <data key="name">AUSTRIA</data>
+  <data key="label">AUSTRIA</data>
+  <data key="author">AUSTRIA</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="9">
+  <data key="name">PEOPLES R CHINA</data>
+  <data key="label">PEOPLES R CHINA</data>
+  <data key="author">PEOPLES R CHINA</data>
+  <data key="year">2014</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">6</data>
+</node>
+<node id="10">
+  <data key="name">GERMANY</data>
+  <data key="label">GERMANY</data>
+  <data key="author">GERMANY</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="11">
+  <data key="name">JAPAN</data>
+  <data key="label">JAPAN</data>
+  <data key="author">JAPAN</data>
+  <data key="year">2005</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="12">
+  <data key="name">SOUTH KOREA</data>
+  <data key="label">SOUTH KOREA</data>
+  <data key="author">SOUTH KOREA</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">3</data>
+</node>
+<node id="13">
+  <data key="name">SWITZERLAND</data>
+  <data key="label">SWITZERLAND</data>
+  <data key="author">SWITZERLAND</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="14">
+  <data key="name">ENGLAND</data>
+  <data key="label">ENGLAND</data>
+  <data key="author">ENGLAND</data>
+  <data key="year">2003</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="15">
+  <data key="name">SPAIN</data>
+  <data key="label">SPAIN</data>
+  <data key="author">SPAIN</data>
+  <data key="year">2014</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="16">
+  <data key="name">SWEDEN</data>
+  <data key="label">SWEDEN</data>
+  <data key="author">SWEDEN</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="17">
+  <data key="name">FINLAND</data>
+  <data key="label">FINLAND</data>
+  <data key="author">FINLAND</data>
+  <data key="year">2001</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="18">
+  <data key="name">USA</data>
+  <data key="label">USA</data>
+  <data key="author">USA</data>
+  <data key="year">2001</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">6</data>
+</node>
+<node id="19">
+  <data key="name">AUSTRALIA</data>
+  <data key="label">AUSTRALIA</data>
+  <data key="author">AUSTRALIA</data>
+  <data key="year">2002</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">6</data>
+</node>
+<node id="20">
+  <data key="name">IRELAND</data>
+  <data key="label">IRELAND</data>
+  <data key="author">IRELAND</data>
+  <data key="year">1998</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="21">
+  <data key="name">MALAYSIA</data>
+  <data key="label">MALAYSIA</data>
+  <data key="author">MALAYSIA</data>
+  <data key="year">2005</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">3</data>
+</node>
+<node id="22">
+  <data key="name">NORWAY</data>
+  <data key="label">NORWAY</data>
+  <data key="author">NORWAY</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="23">
+  <data key="name">ITALY</data>
+  <data key="label">ITALY</data>
+  <data key="author">ITALY</data>
+  <data key="year">2007</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="24">
+  <data key="name">ETHIOPIA</data>
+  <data key="label">ETHIOPIA</data>
+  <data key="author">ETHIOPIA</data>
+  <data key="year">2009</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="25">
+  <data key="name">TUNISIA</data>
+  <data key="label">TUNISIA</data>
+  <data key="author">TUNISIA</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="26">
+  <data key="name">MEXICO</data>
+  <data key="label">MEXICO</data>
+  <data key="author">MEXICO</data>
+  <data key="year">2016</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="27">
+  <data key="name">IRAN</data>
+  <data key="label">IRAN</data>
+  <data key="author">IRAN</data>
+  <data key="year">2015</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">4</data>
+</node>
+<node id="28">
+  <data key="name">SCOTLAND</data>
+  <data key="label">SCOTLAND</data>
+  <data key="author">SCOTLAND</data>
+  <data key="year">2014</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="29">
+  <data key="name">SUDAN</data>
+  <data key="label">SUDAN</data>
+  <data key="author">SUDAN</data>
+  <data key="year">2015</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="30">
+  <data key="name">SAUDI ARABIA</data>
+  <data key="label">SAUDI ARABIA</data>
+  <data key="author">SAUDI ARABIA</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="31">
+  <data key="name">IRAQ</data>
+  <data key="label">IRAQ</data>
+  <data key="author">IRAQ</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="32">
+  <data key="name">NETHERLANDS</data>
+  <data key="label">NETHERLANDS</data>
+  <data key="author">NETHERLANDS</data>
+  <data key="year">2005</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">3</data>
+</node>
+<node id="33">
+  <data key="name">KENYA</data>
+  <data key="label">KENYA</data>
+  <data key="author">KENYA</data>
+  <data key="year">2015</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="34">
+  <data key="name">INDIA</data>
+  <data key="label">INDIA</data>
+  <data key="author">INDIA</data>
+  <data key="year">2016</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<edge source="3" target="7">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="3" target="9">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="3" target="22">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="3" target="27">
+  <data key="weight">1.0</data>
+  <data key="slice">23</data>
+  <data key="year">2018</data>
+</edge>
+<edge source="5" target="21">
+  <data key="weight">1.0</data>
+  <data key="slice">20</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="5" target="27">
+  <data key="weight">1.0</data>
+  <data key="slice">20</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="7" target="9">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="7" target="22">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="9" target="10">
+  <data key="weight">0.5773502588272095</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="9" target="12">
+  <data key="weight">8.164966516233108E-7</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="9" target="18">
+  <data key="weight">9.999999974752427E-7</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="9" target="19">
+  <data key="weight">8.164966516233108E-7</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="9" target="22">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="11" target="21">
+  <data key="weight">1.0</data>
+  <data key="slice">10</data>
+  <data key="year">2005</data>
+</edge>
+<edge source="12" target="19">
+  <data key="weight">1.0</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="12" target="21">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="12" target="27">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="15" target="28">
+  <data key="weight">1.0</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="16" target="31">
+  <data key="weight">1.0</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="18" target="19">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="18" target="26">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="18" target="32">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="18" target="34">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="19" target="21">
+  <data key="weight">9.999999974752427E-7</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="19" target="26">
+  <data key="weight">1.0</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="19" target="27">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="19" target="32">
+  <data key="weight">1.0</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="19" target="34">
+  <data key="weight">1.0</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="21" target="27">
+  <data key="weight">1.0</data>
+  <data key="slice">20</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="25" target="30">
+  <data key="weight">1.0</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="26" target="32">
+  <data key="weight">1.0</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="26" target="34">
+  <data key="weight">1.0</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="29" target="33">
+  <data key="weight">1.0</data>
+  <data key="slice">20</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="32" target="34">
+  <data key="weight">1.0</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+</graph>
+</graphml>

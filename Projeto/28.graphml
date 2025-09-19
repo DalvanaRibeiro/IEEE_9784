@@ -1,0 +1,535 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+<key id="name" for="node" attr.name="name" attr.type="string"/>
+<key id="label" for="node" attr.name="label" attr.type="string"/>
+<key id="author" for="node" attr.name="author" attr.type="string"/>
+<key id="year" for="node" attr.name="year" attr.type="string"/>
+<key id="title" for="node" attr.name="title" attr.type="string"/>
+<key id="so" for="node" attr.name="so" attr.type="string"/>
+<key id="vol" for="node" attr.name="vol" attr.type="string"/>
+<key id="page" for="node" attr.name="pg" attr.type="string"/>
+<key id="ut" for="node" attr.name="ut" attr.type="string"/>
+<key id="freq" for="node" attr.name="freq" attr.type="integer"/>
+<key id="centrality" for="node" attr.name="centrality" attr.type="double"/>
+<key id="weight" for="edge" attr.name="weight" attr.type="float"/>
+<key id="slice" for="edge" attr.name="slice" attr.type="integer"/>
+<key id="year" for="edge" attr.name="year" attr.type="string"/>
+<graph edgedefault="undirected">
+<node id="0">
+  <data key="name">system</data>
+  <data key="label">system</data>
+  <data key="author">system</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">4</data>
+</node>
+<node id="1">
+  <data key="name">hierarchy proce</data>
+  <data key="label">hierarchy proce</data>
+  <data key="author">hierarchy proce</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="2">
+  <data key="name">decision making</data>
+  <data key="label">decision making</data>
+  <data key="author">decision making</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">3</data>
+</node>
+<node id="3">
+  <data key="name">expert knowledge</data>
+  <data key="label">expert knowledge</data>
+  <data key="author">expert knowledge</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="4">
+  <data key="name">aid</data>
+  <data key="label">aid</data>
+  <data key="author">aid</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="5">
+  <data key="name">support system</data>
+  <data key="label">support system</data>
+  <data key="author">support system</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">3</data>
+</node>
+<node id="6">
+  <data key="name">citrus mapping</data>
+  <data key="label">citrus mapping</data>
+  <data key="author">citrus mapping</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="7">
+  <data key="name">area</data>
+  <data key="label">area</data>
+  <data key="author">area</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="8">
+  <data key="name">biodiversity</data>
+  <data key="label">biodiversity</data>
+  <data key="author">biodiversity</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="9">
+  <data key="name">multicriteria decision analysis</data>
+  <data key="label">multicriteria decision analysis</data>
+  <data key="author">multicriteria decision analysis</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">3</data>
+</node>
+<node id="10">
+  <data key="name">framework</data>
+  <data key="label">framework</data>
+  <data key="author">framework</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">4</data>
+</node>
+<node id="11">
+  <data key="name">climate change</data>
+  <data key="label">climate change</data>
+  <data key="author">climate change</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="12">
+  <data key="name">geographic information system</data>
+  <data key="label">geographic information system</data>
+  <data key="author">geographic information system</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">8</data>
+</node>
+<node id="13">
+  <data key="name">community forestmanagement</data>
+  <data key="label">community forestmanagement</data>
+  <data key="author">community forestmanagement</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="14">
+  <data key="name">geographical information system</data>
+  <data key="label">geographical information system</data>
+  <data key="author">geographical information system</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">8</data>
+</node>
+<node id="15">
+  <data key="name">ahp</data>
+  <data key="label">ahp</data>
+  <data key="author">ahp</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="16">
+  <data key="name">decision support</data>
+  <data key="label">decision support</data>
+  <data key="author">decision support</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="17">
+  <data key="name">error</data>
+  <data key="label">error</data>
+  <data key="author">error</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="18">
+  <data key="name">model</data>
+  <data key="label">model</data>
+  <data key="author">model</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">10</data>
+</node>
+<node id="19">
+  <data key="name">site selection</data>
+  <data key="label">site selection</data>
+  <data key="author">site selection</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">4</data>
+</node>
+<node id="20">
+  <data key="name">decision support system</data>
+  <data key="label">decision support system</data>
+  <data key="author">decision support system</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">3</data>
+</node>
+<node id="21">
+  <data key="name">analytical hierarchy proce</data>
+  <data key="label">analytical hierarchy proce</data>
+  <data key="author">analytical hierarchy proce</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="22">
+  <data key="name">city</data>
+  <data key="label">city</data>
+  <data key="author">city</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="23">
+  <data key="name">aggregation</data>
+  <data key="label">aggregation</data>
+  <data key="author">aggregation</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="24">
+  <data key="name">decision utility</data>
+  <data key="label">decision utility</data>
+  <data key="author">decision utility</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="25">
+  <data key="name">gi</data>
+  <data key="label">gi</data>
+  <data key="author">gi</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">6</data>
+</node>
+<node id="26">
+  <data key="name">management</data>
+  <data key="label">management</data>
+  <data key="author">management</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">13</data>
+</node>
+<node id="27">
+  <data key="name">analytic hierarchy proce</data>
+  <data key="label">analytic hierarchy proce</data>
+  <data key="author">analytic hierarchy proce</data>
+  <data key="year"></data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">4</data>
+</node>
+<edge source="0" target="7">
+  <data key="weight">0.3535533845424652</data>
+  <data key="slice">2</data>
+  <data key="year">2011</data>
+</edge>
+<edge source="0" target="9">
+  <data key="weight">5.773503062300733E-7</data>
+  <data key="slice">2</data>
+  <data key="year">2011</data>
+</edge>
+<edge source="1" target="14">
+  <data key="weight">0.5</data>
+  <data key="slice">1</data>
+  <data key="year">2003</data>
+</edge>
+<edge source="1" target="26">
+  <data key="weight">0.8164966106414795</data>
+  <data key="slice">1</data>
+  <data key="year">2003</data>
+</edge>
+<edge source="1" target="27">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">1</data>
+  <data key="year">2003</data>
+</edge>
+<edge source="2" target="3">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">1995</data>
+</edge>
+<edge source="2" target="14">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">0</data>
+  <data key="year">1995</data>
+</edge>
+<edge source="2" target="26">
+  <data key="weight">0.5345224738121033</data>
+  <data key="slice">2</data>
+  <data key="year">2011</data>
+</edge>
+<edge source="3" target="14">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">0</data>
+  <data key="year">1995</data>
+</edge>
+<edge source="4" target="18">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">3</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="4" target="26">
+  <data key="weight">0.5773502588272095</data>
+  <data key="slice">3</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="5" target="10">
+  <data key="weight">0.28867512941360474</data>
+  <data key="slice">2</data>
+  <data key="year">2011</data>
+</edge>
+<edge source="5" target="18">
+  <data key="weight">0.40824830532073975</data>
+  <data key="slice">2</data>
+  <data key="year">2011</data>
+</edge>
+<edge source="6" target="15">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">3</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="6" target="21">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">3</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="6" target="23">
+  <data key="weight">1.0</data>
+  <data key="slice">3</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="7" target="14">
+  <data key="weight">0.3535533845424652</data>
+  <data key="slice">2</data>
+  <data key="year">2011</data>
+</edge>
+<edge source="8" target="26">
+  <data key="weight">0.5773502588272095</data>
+  <data key="slice">1</data>
+  <data key="year">2003</data>
+</edge>
+<edge source="9" target="10">
+  <data key="weight">0.28867512941360474</data>
+  <data key="slice">2</data>
+  <data key="year">2011</data>
+</edge>
+<edge source="9" target="26">
+  <data key="weight">0.4364357888698578</data>
+  <data key="slice">2</data>
+  <data key="year">2011</data>
+</edge>
+<edge source="9" target="27">
+  <data key="weight">0.40824830532073975</data>
+  <data key="slice">2</data>
+  <data key="year">2011</data>
+</edge>
+<edge source="10" target="11">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">2</data>
+  <data key="year">2011</data>
+</edge>
+<edge source="11" target="12">
+  <data key="weight">0.28867512941360474</data>
+  <data key="slice">2</data>
+  <data key="year">2011</data>
+</edge>
+<edge source="12" target="19">
+  <data key="weight">0.40824830532073975</data>
+  <data key="slice">2</data>
+  <data key="year">2011</data>
+</edge>
+<edge source="12" target="26">
+  <data key="weight">0.4629100561141968</data>
+  <data key="slice">2</data>
+  <data key="year">2011</data>
+</edge>
+<edge source="15" target="21">
+  <data key="weight">1.0</data>
+  <data key="slice">3</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="15" target="23">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">3</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="16" target="25">
+  <data key="weight">0.8164966106414795</data>
+  <data key="slice">1</data>
+  <data key="year">2003</data>
+</edge>
+<edge source="16" target="27">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">1</data>
+  <data key="year">2003</data>
+</edge>
+<edge source="17" target="24">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">1995</data>
+</edge>
+<edge source="18" target="20">
+  <data key="weight">0.5</data>
+  <data key="slice">2</data>
+  <data key="year">2011</data>
+</edge>
+<edge source="18" target="22">
+  <data key="weight">0.5</data>
+  <data key="slice">2</data>
+  <data key="year">2011</data>
+</edge>
+<edge source="21" target="23">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">3</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="22" target="25">
+  <data key="weight">0.40824830532073975</data>
+  <data key="slice">2</data>
+  <data key="year">2011</data>
+</edge>
+<edge source="25" target="26">
+  <data key="weight">0.4364357888698578</data>
+  <data key="slice">2</data>
+  <data key="year">2011</data>
+</edge>
+<edge source="26" target="27">
+  <data key="weight">0.5773502588272095</data>
+  <data key="slice">3</data>
+  <data key="year">2019</data>
+</edge>
+</graph>
+</graphml>

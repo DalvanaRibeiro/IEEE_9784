@@ -1,0 +1,21 @@
+<html>
+<head>
+<script type="text/javascript"
+src="http://api.maps.yahoo.com/ajaxymap?v=3.0&appid=YahooDemo"></script>
+<style type="text/css">
+#mapContainer {
+height: 400px;
+width: 600px;}
+</style>
+</head>
+<body><div id="mapContainer"></div>
+<script type="text/javascript">
+function onSmartWinEvent() {
+}
+var map = new YMap(document.getElementById('mapContainer'),YAHOO_MAP_SAT);
+map.addPanControl();
+map.addZoomLong();
+var myPoint = new YGeoPoint(37.4042,-62.0082);
+map.drawZoomAndCenter(myPoint, 16);
+var markers = new Array(0);
+</script></body></html>

@@ -1,0 +1,683 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+<key id="name" for="node" attr.name="name" attr.type="string"/>
+<key id="label" for="node" attr.name="label" attr.type="string"/>
+<key id="author" for="node" attr.name="author" attr.type="string"/>
+<key id="year" for="node" attr.name="year" attr.type="string"/>
+<key id="title" for="node" attr.name="title" attr.type="string"/>
+<key id="so" for="node" attr.name="so" attr.type="string"/>
+<key id="vol" for="node" attr.name="vol" attr.type="string"/>
+<key id="page" for="node" attr.name="pg" attr.type="string"/>
+<key id="ut" for="node" attr.name="ut" attr.type="string"/>
+<key id="freq" for="node" attr.name="freq" attr.type="integer"/>
+<key id="centrality" for="node" attr.name="centrality" attr.type="double"/>
+<key id="weight" for="edge" attr.name="weight" attr.type="float"/>
+<key id="slice" for="edge" attr.name="slice" attr.type="integer"/>
+<key id="year" for="edge" attr.name="year" attr.type="string"/>
+<graph edgedefault="undirected">
+<node id="0">
+  <data key="name">PASQUALE DE TORO</data>
+  <data key="label">PASQUALE DE TORO</data>
+  <data key="author">PASQUALE DE TORO</data>
+  <data key="year">2007</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="1">
+  <data key="name">XIANGYU WANG</data>
+  <data key="label">XIANGYU WANG</data>
+  <data key="author">XIANGYU WANG</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="2">
+  <data key="name">ALVARO RAMIREZGOMEZ</data>
+  <data key="label">ALVARO RAMIREZGOMEZ</data>
+  <data key="author">ALVARO RAMIREZGOMEZ</data>
+  <data key="year">2018</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="3">
+  <data key="name">D FAIRBAIRN</data>
+  <data key="label">D FAIRBAIRN</data>
+  <data key="author">D FAIRBAIRN</data>
+  <data key="year">2003</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="4">
+  <data key="name">AMIN YOUSEFISAHZABI</data>
+  <data key="label">AMIN YOUSEFISAHZABI</data>
+  <data key="author">AMIN YOUSEFISAHZABI</data>
+  <data key="year">2018</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="5">
+  <data key="name">J KANGAS</data>
+  <data key="label">J KANGAS</data>
+  <data key="author">J KANGAS</data>
+  <data key="year">2001</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="6">
+  <data key="name">P S WHARTON</data>
+  <data key="label">P S WHARTON</data>
+  <data key="author">P S WHARTON</data>
+  <data key="year">2008</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="7">
+  <data key="name">CIHAN CETINKAYA</data>
+  <data key="label">CIHAN CETINKAYA</data>
+  <data key="author">CIHAN CETINKAYA</data>
+  <data key="year">2018</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="8">
+  <data key="name">DARWIN GOMEZ FERNANDEZ</data>
+  <data key="label">DARWIN GOMEZ FERNANDEZ</data>
+  <data key="author">DARWIN GOMEZ FERNANDEZ</data>
+  <data key="year">2020</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="9">
+  <data key="name">JACEK MALCZEWSKI</data>
+  <data key="label">JACEK MALCZEWSKI</data>
+  <data key="author">JACEK MALCZEWSKI</data>
+  <data key="year">2006</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="10">
+  <data key="name">DENISE LACH</data>
+  <data key="label">DENISE LACH</data>
+  <data key="author">DENISE LACH</data>
+  <data key="year">2009</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="11">
+  <data key="name">M MINOWA</data>
+  <data key="label">M MINOWA</data>
+  <data key="author">M MINOWA</data>
+  <data key="year">2005</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="12">
+  <data key="name">L DUYNSLAGER</data>
+  <data key="label">L DUYNSLAGER</data>
+  <data key="author">L DUYNSLAGER</data>
+  <data key="year">2008</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="13">
+  <data key="name">DANIEL ILIQUIN TRIGOSO</data>
+  <data key="label">DANIEL ILIQUIN TRIGOSO</data>
+  <data key="author">DANIEL ILIQUIN TRIGOSO</data>
+  <data key="year">2020</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="14">
+  <data key="name">K S R MURTHY</data>
+  <data key="label">K S R MURTHY</data>
+  <data key="author">K S R MURTHY</data>
+  <data key="year">2009</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="15">
+  <data key="name">CHEFU HSUEH</data>
+  <data key="label">CHEFU HSUEH</data>
+  <data key="author">CHEFU HSUEH</data>
+  <data key="year">2006</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="16">
+  <data key="name">ABIY GATACHEW MAMO</data>
+  <data key="label">ABIY GATACHEW MAMO</data>
+  <data key="author">ABIY GATACHEW MAMO</data>
+  <data key="year">2009</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="17">
+  <data key="name">BEHROUZ GOLEIN</data>
+  <data key="label">BEHROUZ GOLEIN</data>
+  <data key="author">BEHROUZ GOLEIN</data>
+  <data key="year">2015</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="18">
+  <data key="name">GUSTAVO ARCINIEGAS</data>
+  <data key="label">GUSTAVO ARCINIEGAS</data>
+  <data key="author">GUSTAVO ARCINIEGAS</data>
+  <data key="year">2012</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="19">
+  <data key="name">ANU PURI</data>
+  <data key="label">ANU PURI</data>
+  <data key="author">ANU PURI</data>
+  <data key="year">2015</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="20">
+  <data key="name">CHRISTOPHE CLARAMUNT</data>
+  <data key="label">CHRISTOPHE CLARAMUNT</data>
+  <data key="author">CHRISTOPHE CLARAMUNT</data>
+  <data key="year">2014</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="21">
+  <data key="name">CONCEPCION MAROTO</data>
+  <data key="label">CONCEPCION MAROTO</data>
+  <data key="author">CONCEPCION MAROTO</data>
+  <data key="year">2014</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="22">
+  <data key="name">SARO LEE</data>
+  <data key="label">SARO LEE</data>
+  <data key="author">SARO LEE</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="23">
+  <data key="name">SJ VENTURA</data>
+  <data key="label">SJ VENTURA</data>
+  <data key="author">SJ VENTURA</data>
+  <data key="year">1995</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="24">
+  <data key="name">CATE FOXLENT</data>
+  <data key="label">CATE FOXLENT</data>
+  <data key="author">CATE FOXLENT</data>
+  <data key="year">2016</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="25">
+  <data key="name">ALI CHABUK</data>
+  <data key="label">ALI CHABUK</data>
+  <data key="author">ALI CHABUK</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="26">
+  <data key="name">ANUAR AHMAD</data>
+  <data key="label">ANUAR AHMAD</data>
+  <data key="author">ANUAR AHMAD</data>
+  <data key="year">2015</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="27">
+  <data key="name">ML MACDONALD</data>
+  <data key="label">ML MACDONALD</data>
+  <data key="author">ML MACDONALD</data>
+  <data key="year">1996</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="28">
+  <data key="name">HEXIANG DUAN</data>
+  <data key="label">HEXIANG DUAN</data>
+  <data key="author">HEXIANG DUAN</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="29">
+  <data key="name">ELGAR BARBOZA CASTILLO</data>
+  <data key="label">ELGAR BARBOZA CASTILLO</data>
+  <data key="author">ELGAR BARBOZA CASTILLO</data>
+  <data key="year">2020</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="30">
+  <data key="name">HASAN ZABIHI</data>
+  <data key="label">HASAN ZABIHI</data>
+  <data key="author">HASAN ZABIHI</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="31">
+  <data key="name">LUIGI FUSCO GIRARD</data>
+  <data key="label">LUIGI FUSCO GIRARD</data>
+  <data key="author">LUIGI FUSCO GIRARD</data>
+  <data key="year">2007</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="32">
+  <data key="name">ALIREZA ARABAMERI</data>
+  <data key="label">ALIREZA ARABAMERI</data>
+  <data key="author">ALIREZA ARABAMERI</data>
+  <data key="year">2020</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="33">
+  <data key="name">MH PHUA</data>
+  <data key="label">MH PHUA</data>
+  <data key="author">MH PHUA</data>
+  <data key="year">2005</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="34">
+  <data key="name">DRAGAN PAMUCAR</data>
+  <data key="label">DRAGAN PAMUCAR</data>
+  <data key="author">DRAGAN PAMUCAR</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="35">
+  <data key="name">MEISHIANG CHANG</data>
+  <data key="label">MEISHIANG CHANG</data>
+  <data key="author">MEISHIANG CHANG</data>
+  <data key="year">2006</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="36">
+  <data key="name">DAWN J WRIGHT</data>
+  <data key="label">DAWN J WRIGHT</data>
+  <data key="author">DAWN J WRIGHT</data>
+  <data key="year">2009</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="37">
+  <data key="name">ALEXEY VOINOV</data>
+  <data key="label">ALEXEY VOINOV</data>
+  <data key="author">ALEXEY VOINOV</data>
+  <data key="year">2016</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="38">
+  <data key="name">HAOYUAN HONG</data>
+  <data key="label">HAOYUAN HONG</data>
+  <data key="author">HAOYUAN HONG</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="39">
+  <data key="name">A ZERGER</data>
+  <data key="label">A ZERGER</data>
+  <data key="author">A ZERGER</data>
+  <data key="year">2002</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="40">
+  <data key="name">RECEP NISANCI</data>
+  <data key="label">RECEP NISANCI</data>
+  <data key="author">RECEP NISANCI</data>
+  <data key="year">2010</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="41">
+  <data key="name">P JANKOWSKI</data>
+  <data key="label">P JANKOWSKI</data>
+  <data key="author">P JANKOWSKI</data>
+  <data key="year">2001</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="42">
+  <data key="name">K M BAKER</data>
+  <data key="label">K M BAKER</data>
+  <data key="author">K M BAKER</data>
+  <data key="year">2008</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="43">
+  <data key="name">PB KEENAN</data>
+  <data key="label">PB KEENAN</data>
+  <data key="author">PB KEENAN</data>
+  <data key="year">1998</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="44">
+  <data key="name">N ERHARUYI</data>
+  <data key="label">N ERHARUYI</data>
+  <data key="author">N ERHARUYI</data>
+  <data key="year">2003</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="45">
+  <data key="name">MK MCCALL</data>
+  <data key="label">MK MCCALL</data>
+  <data key="author">MK MCCALL</data>
+  <data key="year">2005</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="46">
+  <data key="name">ATEEQUE AHMAD</data>
+  <data key="label">ATEEQUE AHMAD</data>
+  <data key="author">ATEEQUE AHMAD</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<edge source="0" target="31">
+  <data key="weight">1.0</data>
+  <data key="slice">2</data>
+  <data key="year">2007</data>
+</edge>
+<edge source="3" target="44">
+  <data key="weight">1.0</data>
+  <data key="slice">1</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="6" target="12">
+  <data key="weight">1.0</data>
+  <data key="slice">2</data>
+  <data key="year">2007</data>
+</edge>
+<edge source="6" target="42">
+  <data key="weight">1.0</data>
+  <data key="slice">2</data>
+  <data key="year">2007</data>
+</edge>
+<edge source="8" target="13">
+  <data key="weight">1.0</data>
+  <data key="slice">4</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="8" target="29">
+  <data key="weight">1.0</data>
+  <data key="slice">4</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="10" target="36">
+  <data key="weight">1.0</data>
+  <data key="slice">2</data>
+  <data key="year">2007</data>
+</edge>
+<edge source="11" target="33">
+  <data key="weight">1.0</data>
+  <data key="slice">1</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="12" target="42">
+  <data key="weight">1.0</data>
+  <data key="slice">2</data>
+  <data key="year">2007</data>
+</edge>
+<edge source="13" target="29">
+  <data key="weight">1.0</data>
+  <data key="slice">4</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="14" target="16">
+  <data key="weight">1.0</data>
+  <data key="slice">2</data>
+  <data key="year">2007</data>
+</edge>
+<edge source="15" target="35">
+  <data key="weight">1.0</data>
+  <data key="slice">1</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="17" target="26">
+  <data key="weight">1.0</data>
+  <data key="slice">3</data>
+  <data key="year">2013</data>
+</edge>
+<edge source="22" target="26">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">4</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="22" target="30">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">4</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="22" target="32">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">4</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="26" target="30">
+  <data key="weight">1.0</data>
+  <data key="slice">4</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="28" target="34">
+  <data key="weight">1.0</data>
+  <data key="slice">4</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="28" target="38">
+  <data key="weight">1.0</data>
+  <data key="slice">4</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="34" target="38">
+  <data key="weight">1.0</data>
+  <data key="slice">4</data>
+  <data key="year">2019</data>
+</edge>
+</graph>
+</graphml>

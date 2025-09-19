@@ -1,0 +1,1809 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+<key id="name" for="node" attr.name="name" attr.type="string"/>
+<key id="label" for="node" attr.name="label" attr.type="string"/>
+<key id="author" for="node" attr.name="author" attr.type="string"/>
+<key id="year" for="node" attr.name="year" attr.type="string"/>
+<key id="title" for="node" attr.name="title" attr.type="string"/>
+<key id="so" for="node" attr.name="so" attr.type="string"/>
+<key id="vol" for="node" attr.name="vol" attr.type="string"/>
+<key id="page" for="node" attr.name="pg" attr.type="string"/>
+<key id="ut" for="node" attr.name="ut" attr.type="string"/>
+<key id="freq" for="node" attr.name="freq" attr.type="integer"/>
+<key id="centrality" for="node" attr.name="centrality" attr.type="double"/>
+<key id="weight" for="edge" attr.name="weight" attr.type="float"/>
+<key id="slice" for="edge" attr.name="slice" attr.type="integer"/>
+<key id="year" for="edge" attr.name="year" attr.type="string"/>
+<graph edgedefault="undirected">
+<node id="0">
+  <data key="name">Univ Idaho</data>
+  <data key="label">Univ Idaho</data>
+  <data key="author">Univ Idaho</data>
+  <data key="year">2001</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="1">
+  <data key="name">Univ Twente</data>
+  <data key="label">Univ Twente</data>
+  <data key="author">Univ Twente</data>
+  <data key="year">2016</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="2">
+  <data key="name">Univ Western Australia</data>
+  <data key="label">Univ Western Australia</data>
+  <data key="author">Univ Western Australia</data>
+  <data key="year">2016</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="3">
+  <data key="name">Tongji Univ</data>
+  <data key="label">Tongji Univ</data>
+  <data key="author">Tongji Univ</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="4">
+  <data key="name">Indian Inst Technol</data>
+  <data key="label">Indian Inst Technol</data>
+  <data key="author">Indian Inst Technol</data>
+  <data key="year">2016</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="5">
+  <data key="name">Univ Kurdistan</data>
+  <data key="label">Univ Kurdistan</data>
+  <data key="author">Univ Kurdistan</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="6">
+  <data key="name">Swiss Fed Inst Technol</data>
+  <data key="label">Swiss Fed Inst Technol</data>
+  <data key="author">Swiss Fed Inst Technol</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="7">
+  <data key="name">Univ Def</data>
+  <data key="label">Univ Def</data>
+  <data key="author">Univ Def</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="8">
+  <data key="name">Univ New England</data>
+  <data key="label">Univ New England</data>
+  <data key="author">Univ New England</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="9">
+  <data key="name">Int Inst GeoInformat Sci  Earth Observat</data>
+  <data key="label">Int Inst GeoInformat Sci  Earth Observat</data>
+  <data key="author">Int Inst GeoInformat Sci  Earth Observat</data>
+  <data key="year">2005</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="10">
+  <data key="name">Chinese Acad Sci</data>
+  <data key="label">Chinese Acad Sci</data>
+  <data key="author">Chinese Acad Sci</data>
+  <data key="year">2014</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="11">
+  <data key="name">Hong Kong Univ Sci  Technol</data>
+  <data key="label">Hong Kong Univ Sci  Technol</data>
+  <data key="author">Hong Kong Univ Sci  Technol</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="12">
+  <data key="name">Univ Sfax</data>
+  <data key="label">Univ Sfax</data>
+  <data key="author">Univ Sfax</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="13">
+  <data key="name">Xinjiang Acad Environm Protect Sci</data>
+  <data key="label">Xinjiang Acad Environm Protect Sci</data>
+  <data key="author">Xinjiang Acad Environm Protect Sci</data>
+  <data key="year">2014</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="14">
+  <data key="name">Lulea Univ Technol</data>
+  <data key="label">Lulea Univ Technol</data>
+  <data key="author">Lulea Univ Technol</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="15">
+  <data key="name">KTU</data>
+  <data key="label">KTU</data>
+  <data key="author">KTU</data>
+  <data key="year">2010</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="16">
+  <data key="name">Univ Western Ontario</data>
+  <data key="label">Univ Western Ontario</data>
+  <data key="author">Univ Western Ontario</data>
+  <data key="year">2006</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="17">
+  <data key="name">Univ Naples Federico 2</data>
+  <data key="label">Univ Naples Federico 2</data>
+  <data key="author">Univ Naples Federico 2</data>
+  <data key="year">2007</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="18">
+  <data key="name">Univ Johannesburg</data>
+  <data key="label">Univ Johannesburg</data>
+  <data key="author">Univ Johannesburg</data>
+  <data key="year">2018</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="19">
+  <data key="name">Forest Res</data>
+  <data key="label">Forest Res</data>
+  <data key="author">Forest Res</data>
+  <data key="year">2014</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="20">
+  <data key="name">Univ Babylon</data>
+  <data key="label">Univ Babylon</data>
+  <data key="author">Univ Babylon</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="21">
+  <data key="name">Curtin Univ</data>
+  <data key="label">Curtin Univ</data>
+  <data key="author">Curtin Univ</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="22">
+  <data key="name">Graz Univ Technol</data>
+  <data key="label">Graz Univ Technol</data>
+  <data key="author">Graz Univ Technol</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="23">
+  <data key="name">Univ Melbourne</data>
+  <data key="label">Univ Melbourne</data>
+  <data key="author">Univ Melbourne</data>
+  <data key="year">2002</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="24">
+  <data key="name">Taibah Univ</data>
+  <data key="label">Taibah Univ</data>
+  <data key="author">Taibah Univ</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="25">
+  <data key="name">US Army Corps Engn</data>
+  <data key="label">US Army Corps Engn</data>
+  <data key="author">US Army Corps Engn</data>
+  <data key="year">2016</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="26">
+  <data key="name">AgResearch</data>
+  <data key="label">AgResearch</data>
+  <data key="author">AgResearch</data>
+  <data key="year">2015</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="27">
+  <data key="name">WHO</data>
+  <data key="label">WHO</data>
+  <data key="author">WHO</data>
+  <data key="year">2015</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="28">
+  <data key="name">Gazi Univ</data>
+  <data key="label">Gazi Univ</data>
+  <data key="author">Gazi Univ</data>
+  <data key="year">2018</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="29">
+  <data key="name">ACECR</data>
+  <data key="label">ACECR</data>
+  <data key="author">ACECR</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="30">
+  <data key="name">Amer Red Cross</data>
+  <data key="label">Amer Red Cross</data>
+  <data key="author">Amer Red Cross</data>
+  <data key="year">2015</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="31">
+  <data key="name">Komar Res Ctr</data>
+  <data key="label">Komar Res Ctr</data>
+  <data key="author">Komar Res Ctr</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="32">
+  <data key="name">Duy Tan Univ</data>
+  <data key="label">Duy Tan Univ</data>
+  <data key="author">Duy Tan Univ</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="33">
+  <data key="name">Jiangsu Ctr Collaborat Innovat Geog Informat Reso</data>
+  <data key="label">Jiangsu Ctr Collaborat Innovat Geog Informat Reso</data>
+  <data key="author">Jiangsu Ctr Collaborat Innovat Geog Informat Reso</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="34">
+  <data key="name">Minist Natl Def</data>
+  <data key="label">Minist Natl Def</data>
+  <data key="author">Minist Natl Def</data>
+  <data key="year">2018</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="35">
+  <data key="name">Michigan State Univ</data>
+  <data key="label">Michigan State Univ</data>
+  <data key="author">Michigan State Univ</data>
+  <data key="year">2008</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="36">
+  <data key="name">US Geol Survey</data>
+  <data key="label">US Geol Survey</data>
+  <data key="author">US Geol Survey</data>
+  <data key="year">2016</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="37">
+  <data key="name">Univ Politecn Valencia</data>
+  <data key="label">Univ Politecn Valencia</data>
+  <data key="author">Univ Politecn Valencia</data>
+  <data key="year">2014</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="38">
+  <data key="name">AMU</data>
+  <data key="label">AMU</data>
+  <data key="author">AMU</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="39">
+  <data key="name">Selcuk Univ</data>
+  <data key="label">Selcuk Univ</data>
+  <data key="author">Selcuk Univ</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="40">
+  <data key="name">Ching Yun uUniv</data>
+  <data key="label">Ching Yun uUniv</data>
+  <data key="author">Ching Yun uUniv</data>
+  <data key="year">2006</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="41">
+  <data key="name">Nanjing Normal Univ</data>
+  <data key="label">Nanjing Normal Univ</data>
+  <data key="author">Nanjing Normal Univ</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="42">
+  <data key="name">Naval Acad Res Inst</data>
+  <data key="label">Naval Acad Res Inst</data>
+  <data key="author">Naval Acad Res Inst</data>
+  <data key="year">2014</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="43">
+  <data key="name">UNICEF</data>
+  <data key="label">UNICEF</data>
+  <data key="author">UNICEF</data>
+  <data key="year">2015</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="44">
+  <data key="name">Univ Washington</data>
+  <data key="label">Univ Washington</data>
+  <data key="author">Univ Washington</data>
+  <data key="year">2001</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="45">
+  <data key="name">Yanshan Univ</data>
+  <data key="label">Yanshan Univ</data>
+  <data key="author">Yanshan Univ</data>
+  <data key="year">2014</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="46">
+  <data key="name">Reinventing Geospatial Inc</data>
+  <data key="label">Reinventing Geospatial Inc</data>
+  <data key="author">Reinventing Geospatial Inc</data>
+  <data key="year">2016</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="47">
+  <data key="name">Jiangsu Prov Engn Lab Smart City Design Simulat </data>
+  <data key="label">Jiangsu Prov Engn Lab Smart City Design Simulat </data>
+  <data key="author">Jiangsu Prov Engn Lab Smart City Design Simulat </data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="48">
+  <data key="name">Univ Guilan</data>
+  <data key="label">Univ Guilan</data>
+  <data key="author">Univ Guilan</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="49">
+  <data key="name">Oregon State Univ</data>
+  <data key="label">Oregon State Univ</data>
+  <data key="author">Oregon State Univ</data>
+  <data key="year">2009</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="50">
+  <data key="name">Kyung Hee Univ</data>
+  <data key="label">Kyung Hee Univ</data>
+  <data key="author">Kyung Hee Univ</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="51">
+  <data key="name">Univ Tehran</data>
+  <data key="label">Univ Tehran</data>
+  <data key="author">Univ Tehran</data>
+  <data key="year">2018</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="52">
+  <data key="name">Sulaimani Univ</data>
+  <data key="label">Sulaimani Univ</data>
+  <data key="author">Sulaimani Univ</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="53">
+  <data key="name">Finnish Forest Res Inst</data>
+  <data key="label">Finnish Forest Res Inst</data>
+  <data key="author">Finnish Forest Res Inst</data>
+  <data key="year">2001</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="54">
+  <data key="name">Chung Hua Univ</data>
+  <data key="label">Chung Hua Univ</data>
+  <data key="author">Chung Hua Univ</data>
+  <data key="year">2006</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="55">
+  <data key="name">Xinjiang Univ</data>
+  <data key="label">Xinjiang Univ</data>
+  <data key="author">Xinjiang Univ</data>
+  <data key="year">2014</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="56">
+  <data key="name">Turkish Air Force Acad</data>
+  <data key="label">Turkish Air Force Acad</data>
+  <data key="author">Turkish Air Force Acad</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="57">
+  <data key="name">Mil Geog Inst</data>
+  <data key="label">Mil Geog Inst</data>
+  <data key="author">Mil Geog Inst</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="58">
+  <data key="name">Shanghai Jiao Tong Univ</data>
+  <data key="label">Shanghai Jiao Tong Univ</data>
+  <data key="author">Shanghai Jiao Tong Univ</data>
+  <data key="year">2014</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="59">
+  <data key="name">Univ Politecn Madrid</data>
+  <data key="label">Univ Politecn Madrid</data>
+  <data key="author">Univ Politecn Madrid</data>
+  <data key="year">2018</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="60">
+  <data key="name">Old Dominion Univ</data>
+  <data key="label">Old Dominion Univ</data>
+  <data key="author">Old Dominion Univ</data>
+  <data key="year">2014</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="61">
+  <data key="name">Natl Univ Ireland Univ Coll Dublin</data>
+  <data key="label">Natl Univ Ireland Univ Coll Dublin</data>
+  <data key="author">Natl Univ Ireland Univ Coll Dublin</data>
+  <data key="year">1998</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="62">
+  <data key="name">Tech Univ Dresden</data>
+  <data key="label">Tech Univ Dresden</data>
+  <data key="author">Tech Univ Dresden</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="63">
+  <data key="name">Kurdistan Inst Strateg Studies  Sci Res</data>
+  <data key="label">Kurdistan Inst Strateg Studies  Sci Res</data>
+  <data key="author">Kurdistan Inst Strateg Studies  Sci Res</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="64">
+  <data key="name">Korea Univ Sci  Technol</data>
+  <data key="label">Korea Univ Sci  Technol</data>
+  <data key="author">Korea Univ Sci  Technol</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="65">
+  <data key="name">South Sudan Red Cross Soc</data>
+  <data key="label">South Sudan Red Cross Soc</data>
+  <data key="author">South Sudan Red Cross Soc</data>
+  <data key="year">2015</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="66">
+  <data key="name">Minist Hlth</data>
+  <data key="label">Minist Hlth</data>
+  <data key="author">Minist Hlth</data>
+  <data key="year">2015</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="67">
+  <data key="name">Nanjing Univ</data>
+  <data key="label">Nanjing Univ</data>
+  <data key="author">Nanjing Univ</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="68">
+  <data key="name">Marmara Univ</data>
+  <data key="label">Marmara Univ</data>
+  <data key="author">Marmara Univ</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="69">
+  <data key="name">Ton Duc Thang Univ</data>
+  <data key="label">Ton Duc Thang Univ</data>
+  <data key="author">Ton Duc Thang Univ</data>
+  <data key="year">2018</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="70">
+  <data key="name">Iran Citrus Res Inst</data>
+  <data key="label">Iran Citrus Res Inst</data>
+  <data key="author">Iran Citrus Res Inst</data>
+  <data key="year">2015</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="71">
+  <data key="name">Univ Kufa</data>
+  <data key="label">Univ Kufa</data>
+  <data key="author">Univ Kufa</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="72">
+  <data key="name">Univ Texas Austin</data>
+  <data key="label">Univ Texas Austin</data>
+  <data key="author">Univ Texas Austin</data>
+  <data key="year">2016</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="73">
+  <data key="name">Univ Sci  Technol China</data>
+  <data key="label">Univ Sci  Technol China</data>
+  <data key="author">Univ Sci  Technol China</data>
+  <data key="year">2014</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="74">
+  <data key="name">Komar Univ Sci  Technol</data>
+  <data key="label">Komar Univ Sci  Technol</data>
+  <data key="author">Komar Univ Sci  Technol</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="75">
+  <data key="name">State Key Lab Cultivat Base Geog Environm Evolut</data>
+  <data key="label">State Key Lab Cultivat Base Geog Environm Evolut</data>
+  <data key="author">State Key Lab Cultivat Base Geog Environm Evolut</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="76">
+  <data key="name">Politecn Torino</data>
+  <data key="label">Politecn Torino</data>
+  <data key="author">Politecn Torino</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="77">
+  <data key="name">Univ Nacl Autonoma Mexico</data>
+  <data key="label">Univ Nacl Autonoma Mexico</data>
+  <data key="author">Univ Nacl Autonoma Mexico</data>
+  <data key="year">2016</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="78">
+  <data key="name">Univ Def Belgrade</data>
+  <data key="label">Univ Def Belgrade</data>
+  <data key="author">Univ Def Belgrade</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="79">
+  <data key="name">Gaziantep Univ</data>
+  <data key="label">Gaziantep Univ</data>
+  <data key="author">Gaziantep Univ</data>
+  <data key="year">2018</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="80">
+  <data key="name">Univ Malaysia Sabah</data>
+  <data key="label">Univ Malaysia Sabah</data>
+  <data key="author">Univ Malaysia Sabah</data>
+  <data key="year">2005</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="81">
+  <data key="name">Minist Water Resources</data>
+  <data key="label">Minist Water Resources</data>
+  <data key="author">Minist Water Resources</data>
+  <data key="year">2009</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="82">
+  <data key="name">Western Michigan Univ</data>
+  <data key="label">Western Michigan Univ</data>
+  <data key="author">Western Michigan Univ</data>
+  <data key="year">2008</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="83">
+  <data key="name">Korea Inst Geosci  Mineral Resources KIGAM</data>
+  <data key="label">Korea Inst Geosci  Mineral Resources KIGAM</data>
+  <data key="author">Korea Inst Geosci  Mineral Resources KIGAM</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="84">
+  <data key="name">Univ Newcastle Upon Tyne</data>
+  <data key="label">Univ Newcastle Upon Tyne</data>
+  <data key="author">Univ Newcastle Upon Tyne</data>
+  <data key="year">2003</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="85">
+  <data key="name">Ondokuz Mayis Univ</data>
+  <data key="label">Ondokuz Mayis Univ</data>
+  <data key="author">Ondokuz Mayis Univ</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="86">
+  <data key="name">China Univ Geosci</data>
+  <data key="label">China Univ Geosci</data>
+  <data key="author">China Univ Geosci</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="87">
+  <data key="name">Eastern African  Indian Ocean Islands Delegat</data>
+  <data key="label">Eastern African  Indian Ocean Islands Delegat</data>
+  <data key="author">Eastern African  Indian Ocean Islands Delegat</data>
+  <data key="year">2015</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="88">
+  <data key="name">Vrije Univ Amsterdam</data>
+  <data key="label">Vrije Univ Amsterdam</data>
+  <data key="author">Vrije Univ Amsterdam</data>
+  <data key="year">2012</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="89">
+  <data key="name">Chongqing Univ</data>
+  <data key="label">Chongqing Univ</data>
+  <data key="author">Chongqing Univ</data>
+  <data key="year">2017</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="90">
+  <data key="name">Univ Addis Ababa</data>
+  <data key="label">Univ Addis Ababa</data>
+  <data key="author">Univ Addis Ababa</data>
+  <data key="year">2009</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="91">
+  <data key="name">Adana Sci  Technol Univ</data>
+  <data key="label">Adana Sci  Technol Univ</data>
+  <data key="author">Adana Sci  Technol Univ</data>
+  <data key="year">2018</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="92">
+  <data key="name">Univ Payam Noor</data>
+  <data key="label">Univ Payam Noor</data>
+  <data key="author">Univ Payam Noor</data>
+  <data key="year">2019</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="93">
+  <data key="name">Univ Teknol Malaysia</data>
+  <data key="label">Univ Teknol Malaysia</data>
+  <data key="author">Univ Teknol Malaysia</data>
+  <data key="year">2015</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="94">
+  <data key="name">Univ Tokyo</data>
+  <data key="label">Univ Tokyo</data>
+  <data key="author">Univ Tokyo</data>
+  <data key="year">2005</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<edge source="0" target="44">
+  <data key="weight">1.0</data>
+  <data key="slice">6</data>
+  <data key="year">2001</data>
+</edge>
+<edge source="1" target="2">
+  <data key="weight">1.0</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="1" target="4">
+  <data key="weight">1.0</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="1" target="36">
+  <data key="weight">1.0</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="1" target="72">
+  <data key="weight">1.0</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="1" target="77">
+  <data key="weight">1.0</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="2" target="4">
+  <data key="weight">1.0</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="2" target="36">
+  <data key="weight">1.0</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="2" target="72">
+  <data key="weight">1.0</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="2" target="77">
+  <data key="weight">1.0</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="3" target="62">
+  <data key="weight">1.0</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="4" target="36">
+  <data key="weight">1.0</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="4" target="72">
+  <data key="weight">1.0</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="4" target="77">
+  <data key="weight">1.0</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="5" target="8">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="5" target="64">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="5" target="83">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="5" target="92">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="7" target="10">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="7" target="32">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="7" target="33">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="7" target="41">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="7" target="57">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="7" target="75">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="7" target="86">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="8" target="64">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="8" target="83">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="8" target="92">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="10" target="13">
+  <data key="weight">9.999999974752427E-7</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="10" target="32">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="10" target="33">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="10" target="41">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="10" target="45">
+  <data key="weight">9.999999974752427E-7</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="10" target="55">
+  <data key="weight">9.999999974752427E-7</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="10" target="57">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="10" target="58">
+  <data key="weight">9.999999974752427E-7</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="10" target="60">
+  <data key="weight">9.999999974752427E-7</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="10" target="73">
+  <data key="weight">9.999999974752427E-7</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="10" target="75">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="10" target="86">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="11" target="21">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="11" target="50">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="12" target="24">
+  <data key="weight">1.0</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="13" target="45">
+  <data key="weight">1.0</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="13" target="55">
+  <data key="weight">1.0</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="13" target="58">
+  <data key="weight">1.0</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="13" target="60">
+  <data key="weight">1.0</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="13" target="73">
+  <data key="weight">1.0</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="14" target="20">
+  <data key="weight">1.0</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="14" target="31">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="14" target="52">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="14" target="63">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="14" target="71">
+  <data key="weight">1.0</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="14" target="74">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="19" target="37">
+  <data key="weight">1.0</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="20" target="71">
+  <data key="weight">1.0</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="21" target="50">
+  <data key="weight">1.0</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="21" target="89">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="25" target="46">
+  <data key="weight">1.0</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="26" target="70">
+  <data key="weight">1.0</data>
+  <data key="slice">20</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="26" target="93">
+  <data key="weight">1.0</data>
+  <data key="slice">20</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="27" target="30">
+  <data key="weight">1.0</data>
+  <data key="slice">20</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="27" target="43">
+  <data key="weight">1.0</data>
+  <data key="slice">20</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="27" target="65">
+  <data key="weight">1.0</data>
+  <data key="slice">20</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="27" target="66">
+  <data key="weight">1.0</data>
+  <data key="slice">20</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="27" target="87">
+  <data key="weight">1.0</data>
+  <data key="slice">20</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="28" target="34">
+  <data key="weight">1.0</data>
+  <data key="slice">23</data>
+  <data key="year">2018</data>
+</edge>
+<edge source="28" target="79">
+  <data key="weight">1.0</data>
+  <data key="slice">23</data>
+  <data key="year">2018</data>
+</edge>
+<edge source="28" target="91">
+  <data key="weight">1.0</data>
+  <data key="slice">23</data>
+  <data key="year">2018</data>
+</edge>
+<edge source="29" target="48">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="30" target="43">
+  <data key="weight">1.0</data>
+  <data key="slice">20</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="30" target="65">
+  <data key="weight">1.0</data>
+  <data key="slice">20</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="30" target="66">
+  <data key="weight">1.0</data>
+  <data key="slice">20</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="30" target="87">
+  <data key="weight">1.0</data>
+  <data key="slice">20</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="31" target="52">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="31" target="63">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="31" target="74">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="32" target="33">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="32" target="41">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="32" target="57">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="32" target="75">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="32" target="86">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="33" target="41">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="33" target="57">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="33" target="75">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="33" target="86">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="34" target="79">
+  <data key="weight">1.0</data>
+  <data key="slice">23</data>
+  <data key="year">2018</data>
+</edge>
+<edge source="34" target="91">
+  <data key="weight">1.0</data>
+  <data key="slice">23</data>
+  <data key="year">2018</data>
+</edge>
+<edge source="35" target="82">
+  <data key="weight">1.0</data>
+  <data key="slice">13</data>
+  <data key="year">2008</data>
+</edge>
+<edge source="36" target="72">
+  <data key="weight">1.0</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="36" target="77">
+  <data key="weight">1.0</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="39" target="85">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="40" target="54">
+  <data key="weight">1.0</data>
+  <data key="slice">11</data>
+  <data key="year">2006</data>
+</edge>
+<edge source="41" target="57">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="41" target="75">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="41" target="86">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="43" target="65">
+  <data key="weight">1.0</data>
+  <data key="slice">20</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="43" target="66">
+  <data key="weight">1.0</data>
+  <data key="slice">20</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="43" target="87">
+  <data key="weight">1.0</data>
+  <data key="slice">20</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="45" target="55">
+  <data key="weight">1.0</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="45" target="58">
+  <data key="weight">1.0</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="45" target="60">
+  <data key="weight">1.0</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="45" target="73">
+  <data key="weight">1.0</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="47" target="67">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="50" target="89">
+  <data key="weight">0.7071067690849304</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="51" target="69">
+  <data key="weight">1.0</data>
+  <data key="slice">23</data>
+  <data key="year">2018</data>
+</edge>
+<edge source="52" target="63">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="52" target="74">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="55" target="58">
+  <data key="weight">1.0</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="55" target="60">
+  <data key="weight">1.0</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="55" target="73">
+  <data key="weight">1.0</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="56" target="68">
+  <data key="weight">1.0</data>
+  <data key="slice">22</data>
+  <data key="year">2017</data>
+</edge>
+<edge source="57" target="75">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="57" target="86">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="58" target="60">
+  <data key="weight">1.0</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="58" target="73">
+  <data key="weight">1.0</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="60" target="73">
+  <data key="weight">1.0</data>
+  <data key="slice">19</data>
+  <data key="year">2014</data>
+</edge>
+<edge source="63" target="74">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="64" target="83">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="64" target="92">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="65" target="66">
+  <data key="weight">1.0</data>
+  <data key="slice">20</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="65" target="87">
+  <data key="weight">1.0</data>
+  <data key="slice">20</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="66" target="87">
+  <data key="weight">1.0</data>
+  <data key="slice">20</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="70" target="93">
+  <data key="weight">1.0</data>
+  <data key="slice">20</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="72" target="77">
+  <data key="weight">1.0</data>
+  <data key="slice">21</data>
+  <data key="year">2016</data>
+</edge>
+<edge source="75" target="86">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+<edge source="79" target="91">
+  <data key="weight">1.0</data>
+  <data key="slice">23</data>
+  <data key="year">2018</data>
+</edge>
+<edge source="80" target="94">
+  <data key="weight">1.0</data>
+  <data key="slice">10</data>
+  <data key="year">2005</data>
+</edge>
+<edge source="81" target="90">
+  <data key="weight">1.0</data>
+  <data key="slice">14</data>
+  <data key="year">2009</data>
+</edge>
+<edge source="83" target="92">
+  <data key="weight">1.0</data>
+  <data key="slice">24</data>
+  <data key="year">2019</data>
+</edge>
+</graph>
+</graphml>

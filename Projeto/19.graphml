@@ -1,0 +1,532 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+<key id="name" for="node" attr.name="name" attr.type="string"/>
+<key id="label" for="node" attr.name="label" attr.type="string"/>
+<key id="author" for="node" attr.name="author" attr.type="string"/>
+<key id="year" for="node" attr.name="year" attr.type="string"/>
+<key id="title" for="node" attr.name="title" attr.type="string"/>
+<key id="so" for="node" attr.name="so" attr.type="string"/>
+<key id="vol" for="node" attr.name="vol" attr.type="string"/>
+<key id="page" for="node" attr.name="pg" attr.type="string"/>
+<key id="ut" for="node" attr.name="ut" attr.type="string"/>
+<key id="freq" for="node" attr.name="freq" attr.type="integer"/>
+<key id="centrality" for="node" attr.name="centrality" attr.type="double"/>
+<key id="weight" for="edge" attr.name="weight" attr.type="float"/>
+<key id="slice" for="edge" attr.name="slice" attr.type="integer"/>
+<key id="year" for="edge" attr.name="year" attr.type="string"/>
+<graph edgedefault="undirected">
+<node id="0">
+  <data key="name">ANDRIENKO G</data>
+  <data key="label">ANDRIENKO G, 1900, SO, V, P</data>
+  <data key="author">ANDRIENKO G, 1900, SO, V, P</data>
+  <data key="year">2007</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">3</data>
+</node>
+<node id="1">
+  <data key="name">ARCINIEGAS G A</data>
+  <data key="label">ARCINIEGAS G A, 1900, SO, V, P</data>
+  <data key="author">ARCINIEGAS G A, 1900, SO, V, P</data>
+  <data key="year">2012</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="2">
+  <data key="name">ARCINIEGAS G</data>
+  <data key="label">ARCINIEGAS G, 1900, SO, V, P</data>
+  <data key="author">ARCINIEGAS G, 1900, SO, V, P</data>
+  <data key="year">2011</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="3">
+  <data key="name">BISHOP ID</data>
+  <data key="label">BISHOP ID, 1900, SO, V, P</data>
+  <data key="author">BISHOP ID, 1900, SO, V, P</data>
+  <data key="year">2009</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="4">
+  <data key="name">BOIX LR</data>
+  <data key="label">BOIX LR, 1900, SO, V, P</data>
+  <data key="author">BOIX LR, 1900, SO, V, P</data>
+  <data key="year">2008</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="5">
+  <data key="name">BOROUSHAKI S</data>
+  <data key="label">BOROUSHAKI S, 1900, SO, V, P</data>
+  <data key="author">BOROUSHAKI S, 1900, SO, V, P</data>
+  <data key="year">2010</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">2</data>
+</node>
+<node id="6">
+  <data key="name">CARTON LJ</data>
+  <data key="label">CARTON LJ, 1900, SO, V, P</data>
+  <data key="author">CARTON LJ, 1900, SO, V, P</data>
+  <data key="year">2009</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="7">
+  <data key="name">CORNELISSE A C</data>
+  <data key="label">CORNELISSE A C, 1900, SO, V, P</data>
+  <data key="author">CORNELISSE A C, 1900, SO, V, P</data>
+  <data key="year">2007</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="8">
+  <data key="name">GEERTMAN S</data>
+  <data key="label">GEERTMAN S, 1900, SO, V, P</data>
+  <data key="author">GEERTMAN S, 1900, SO, V, P</data>
+  <data key="year">2009</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="9">
+  <data key="name">GOOSEN H</data>
+  <data key="label">GOOSEN H, 1900, SO, V, P</data>
+  <data key="author">GOOSEN H, 1900, SO, V, P</data>
+  <data key="year">2007</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="10">
+  <data key="name">GREENE R</data>
+  <data key="label">GREENE R, 1900, SO, V, P</data>
+  <data key="author">GREENE R, 1900, SO, V, P</data>
+  <data key="year">2010</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="11">
+  <data key="name">JANKOWSKI P</data>
+  <data key="label">JANKOWSKI P, 1900, SO, V, P</data>
+  <data key="author">JANKOWSKI P, 1900, SO, V, P</data>
+  <data key="year">2009</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="12">
+  <data key="name">JANSSEN R</data>
+  <data key="label">JANSSEN R, 1900, SO, V, P</data>
+  <data key="author">JANSSEN R, 1900, SO, V, P</data>
+  <data key="year">2008</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="13">
+  <data key="name">KOKKONEN T</data>
+  <data key="label">KOKKONEN T, 1900, SO, V, P</data>
+  <data key="author">KOKKONEN T, 1900, SO, V, P</data>
+  <data key="year">2010</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="14">
+  <data key="name">PAK MV</data>
+  <data key="label">PAK MV, 1900, SO, V, P</data>
+  <data key="author">PAK MV, 1900, SO, V, P</data>
+  <data key="year">2010</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="15">
+  <data key="name">PETTIT CJ</data>
+  <data key="label">PETTIT CJ, 1900, SO, V, P</data>
+  <data key="author">PETTIT CJ, 1900, SO, V, P</data>
+  <data key="year">2011</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="16">
+  <data key="name">SALTER JD</data>
+  <data key="label">SALTER JD, 1900, SO, V, P</data>
+  <data key="author">SALTER JD, 1900, SO, V, P</data>
+  <data key="year">2009</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="17">
+  <data key="name">SANTE-RIVEIRA I</data>
+  <data key="label">SANTE-RIVEIRA I, 1900, SO, V, P</data>
+  <data key="author">SANTE-RIVEIRA I, 1900, SO, V, P</data>
+  <data key="year">2008</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="18">
+  <data key="name">SHARMA S</data>
+  <data key="label">SHARMA S, 1900, SO, V, P</data>
+  <data key="author">SHARMA S, 1900, SO, V, P</data>
+  <data key="year">2011</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<edge source="0" target="1">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="0" target="2">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="0" target="3">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="0" target="4">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="0" target="5">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="0" target="6">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="0" target="7">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="0" target="8">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="0" target="9">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="0" target="10">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="0" target="11">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="0" target="12">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="0" target="13">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="0" target="14">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="0" target="15">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="0" target="16">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="0" target="17">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="0" target="18">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="1" target="2">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="1" target="3">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="1" target="4">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="1" target="5">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="1" target="6">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="1" target="7">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="1" target="8">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="1" target="9">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="1" target="10">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="1" target="11">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="1" target="12">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="1" target="13">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="1" target="14">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="1" target="15">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="1" target="16">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="1" target="17">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="1" target="18">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="2" target="3">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="2" target="4">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="2" target="5">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="2" target="6">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="2" target="7">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="2" target="8">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="2" target="9">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="2" target="10">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="2" target="11">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="2" target="12">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="2" target="13">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="2" target="14">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="2" target="15">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="2" target="16">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="2" target="17">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="2" target="18">
+  <data key="weight">0.01</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="3" target="4">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="3" target="5">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="3" target="6">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="3" target="7">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="3" target="8">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+<edge source="3" target="9">
+  <data key="weight">1.0</data>
+  <data key="slice">0</data>
+  <data key="year">2021</data>
+</edge>
+</graph>
+</graphml>
